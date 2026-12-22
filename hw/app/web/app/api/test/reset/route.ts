@@ -1,0 +1,3 @@
+import {Pool} from 'pg';import {testApiAllowed} from '../../../../lib/auth';
+const g=globalThis as typeof globalThis&{__sitegatePgPool?:Pool};
+export async function POST(req:Request){if(!testApiAllowed(req.headers.get('x-test-key')))return Response.json({error:'forbidden'},{status:403});const p=g.__sitegatePgPool??=new Pool({connectionString:process.env.DATABASE_URL});await p.query('TRUNCATE overrides,detections,attempts,items,batches,sessions,users RESTART IDENTITY CASCADE');await p.query("INSERT INTO dispatcher_state(id,paused,consecutive_urgent,next_seq) VALUES(1,false,0,0) ON CONFLICT(id) DO UPDATE SET paused=false,consecutive_urgent=0,next_seq=0");await p.query('TRUNCATE upstream_stats');return Response.json({ok:true})}

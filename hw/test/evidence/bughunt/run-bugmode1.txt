@@ -1,0 +1,272 @@
+
+Running 74 tests using 1 worker
+
+  ✓   1 test/e2e/tc.spec.js:225:3 › TC-R1-1 p5_nh0_nm0_nv0.jpg => OK (9.7s)
+  ✓   2 test/e2e/tc.spec.js:225:3 › TC-R1-2 p5_nh1_nm0_nv0.jpg => ALERT (9.0s)
+  ✓   3 test/e2e/tc.spec.js:225:3 › TC-R1-3 p5_nh2_nm0_nv0.jpg => ALERT (7.8s)
+  ✓   4 test/e2e/tc.spec.js:225:3 › TC-R2-1 p5_nh0_nm0_nv0_r2.jpg => OK (7.9s)
+  ✓   5 test/e2e/tc.spec.js:225:3 › TC-R2-2 p5_nh0_nm1_nv0.jpg => WARN (7.6s)
+  ✘   6 test/e2e/tc.spec.js:225:3 › TC-R2-3 p5_nh0_nm2_nv0.jpg => ALERT (1.2m)
+  ✓   7 test/e2e/tc.spec.js:225:3 › TC-R2-4 p5_nh0_nm3_nv0.jpg => ALERT (9.1s)
+  ✓   8 test/e2e/tc.spec.js:225:3 › TC-R3-1 p4_nh0_nm0_nv1.jpg => WARN (8.6s)
+  ✓   9 test/e2e/tc.spec.js:225:3 › TC-R3-2 p4_nh0_nm0_nv2.jpg => WARN (7.6s)
+  ✓  10 test/e2e/tc.spec.js:225:3 › TC-R3-3 p4_nh0_nm0_nv3.jpg => ALERT (7.5s)
+  ✓  11 test/e2e/tc.spec.js:225:3 › TC-R3-4 p4_nh0_nm0_nv0.jpg => OK (7.7s)
+  ✓  12 test/e2e/tc.spec.js:225:3 › TC-R4-1 p0_nh0_nm0_nv0.jpg => INVALID (7.5s)
+  ✓  13 test/e2e/tc.spec.js:225:3 › TC-R4-2 p1_nh0_nm0_nv0.jpg => OK (7.3s)
+  ✓  14 test/e2e/tc.spec.js:225:3 › TC-R4-3 p2_nh0_nm0_nv0.jpg => OK (8.1s)
+  ✓  15 test/e2e/tc.spec.js:225:3 › TC-R4-4 p15_nh0_nm0_nv0.jpg => OK (7.7s)
+  ✘  16 test/e2e/tc.spec.js:225:3 › TC-R4-5 p16_nh0_nm0_nv0.jpg => INVALID (1.2m)
+  ✓  17 test/e2e/tc.spec.js:225:3 › TC-R4-6 p17_nh0_nm0_nv0.jpg => INVALID (8.0s)
+  ✘  18 test/e2e/tc.spec.js:225:3 › TC-PRI-1 p16_nh1_nm0_nv0.jpg => INVALID (1.2m)
+  ✓  19 test/e2e/tc.spec.js:225:3 › TC-MOCK-1 gate.jpg => OK (7.9s)
+  ✓  20 test/e2e/tc.spec.js:225:3 › TC-MOCK-2 p6_nh0_nm1_nv3_a.jpg => WARN (7.6s)
+  ✓  21 test/e2e/tc.spec.js:235:1 › TC-G1-1 empty normal batch is rejected atomically (1.6s)
+  ✓  22 test/e2e/tc.spec.js:242:1 › TC-G1-2 normal batch of one is accepted (2.0s)
+  ✓  23 test/e2e/tc.spec.js:249:3 › TC-G1-3 normal batch of 29 is accepted (8.7s)
+  ✓  24 test/e2e/tc.spec.js:249:3 › TC-G1-4 normal batch of 30 is accepted (8.6s)
+  ✓  25 test/e2e/tc.spec.js:258:1 › TC-G1-5 normal batch of 31 is rejected atomically (1.7s)
+  ✓  26 test/e2e/tc.spec.js:266:1 › TC-G1-6 normal batch of two is accepted with final OK rows (8.5s)
+  ✓  27 test/e2e/tc.spec.js:278:1 › TC-G2-1 JPEG one byte below 5 MiB is accepted (3.3s)
+  ✓  28 test/e2e/tc.spec.js:284:1 › TC-G2-2 JPEG exactly 5 MiB is accepted (3.2s)
+  ✓  29 test/e2e/tc.spec.js:290:1 › TC-G2-3 JPEG one byte over 5 MiB rejects the whole batch (3.0s)
+  ✓  30 test/e2e/tc.spec.js:297:1 › TC-G2-4 a PNG image is accepted (1.9s)
+  ✓  31 test/e2e/tc.spec.js:303:1 › TC-G2-5 a non-image file rejects the whole batch (1.6s)
+  ✓  32 test/e2e/tc.spec.js:311:3 › TC-G3-1 urgent batch of 4 is accepted and marked urgent (2.2s)
+  ✓  33 test/e2e/tc.spec.js:311:3 › TC-G3-2 urgent batch of 5 is accepted and marked urgent (2.2s)
+  ✘  34 test/e2e/tc.spec.js:321:1 › TC-G3-3 urgent batch of six is rejected atomically (7.7s)
+  ✓  35 test/e2e/tc.spec.js:329:1 › TC-G4-1 dispatcher enforces urgent four to one with normal work waiting (11.5s)
+  ✓  36 test/e2e/tc.spec.js:354:1 › TC-G4-2 urgent work may run six consecutively when no normal item waits (9.1s)
+  ✓  37 test/e2e/tc.spec.js:370:1 › TC-G5-1 mock retries fail2 twice and poison exactly three times (8.5s)
+  ✓  38 test/e2e/tc.spec.js:384:1 › TC-G5-2 resubmitting poison creates a fresh three-attempt ERROR row (14.6s)
+  ✓  39 test/e2e/tc.spec.js:404:1 › TC-G6-1 normal queue accepts P plus n equal to 199 (6.2s)
+  ✓  40 test/e2e/tc.spec.js:412:1 › TC-G6-2 normal queue accepts P plus n equal to 200 (7.1s)
+  ✓  41 test/e2e/tc.spec.js:420:1 › TC-G6-3 item 201 returns HTTP 429 and Retry-After 60 (7.1s)
+  ✓  42 test/e2e/tc.spec.js:432:1 › TC-G6-4 Retry-After is 60, 120 and 180 at P plus n 208, 209 and 217 (7.6s)
+  ✓  43 test/e2e/tc.spec.js:452:1 › TC-G6-5 urgent five is accepted while normal pending remains 200 (6.9s)
+  ✓  44 test/e2e/tc.spec.js:474:3 › TC-G7-1 G7 precedence gives ALERT for p5_nh0_nm1_nv3.jpg (7.5s)
+  ✓  45 test/e2e/tc.spec.js:474:3 › TC-G7-2 G7 precedence gives WARN for p5_nh0_nm1_nv1.jpg (7.4s)
+  ✓  46 test/e2e/tc.spec.js:474:3 › TC-G7-3 G7 precedence gives INVALID for p0_nh0_nm0_nv1.jpg (7.6s)
+  ✓  47 test/e2e/tc.spec.js:491:1 › TC-G8-1 reviewer override rejects a nine code point reason (9.7s)
+  ✓  48 test/e2e/tc.spec.js:502:1 › TC-G8-2 reviewer override accepts a trimmed ten code point reason (8.4s)
+  ✓  49 test/e2e/tc.spec.js:512:1 › TC-G8-3 reviewer override accepts an eleven code point reason (8.4s)
+  ✓  50 test/e2e/tc.spec.js:523:1 › TC-G8-4 staff and admin cannot override through UI or a replayed server action (9.7s)
+  ✓  51 test/e2e/tc.spec.js:560:1 › TC-G9-1 report excludes INVALID and ERROR from OK rate and exports CSV (5.2s)
+  ✓  52 test/e2e/tc.spec.js:588:3 › TC-G10-1 report ok rate 89.9 gives alert red (7.8s)
+  ✓  53 test/e2e/tc.spec.js:588:3 › TC-G10-2 report ok rate 90.0 gives alert none (4.9s)
+  ✓  54 test/e2e/tc.spec.js:588:3 › TC-G10-3 report ok rate 90.1 gives alert none (8.5s)
+  ✓  55 test/e2e/tc.spec.js:601:1 › TC-G11-1 CSV header and U1 report row match the displayed report (2.7s)
+  ✓  56 test/e2e/tc.spec.js:621:1 › TC-G12-1 staff2 cannot see staff1 U1 results (2.7s)
+  ✓  57 test/e2e/tc.spec.js:629:1 › TC-G12-2 staff1 is denied telemetry (1.6s)
+  ✓  58 test/e2e/tc.spec.js:637:1 › TC-G12-3 admin1 cannot submit or override results (9.6s)
+  ✓  59 test/e2e/tc.spec.js:659:1 › TC-G12-4 reviewer1 sees U1 and U2 results and reports (3.8s)
+  ✓  60 test/e2e/tc.spec.js:674:1 › TC-G9-2 report rate uses overridden status (9.8s)
+  ✓  61 test/e2e/tc.spec.js:702:1 › TC-G9-3 report shows NA and no alert when denominator is zero (8.9s)
+  ✓  62 test/e2e/tc.spec.js:716:1 › TC-G9-4 report rate rounds half up at 89.94, 89.95 and 89.96 (1.2s)
+  ✓  63 test/e2e/tc.spec.js:732:1 › TC-G9-5 report counts the upload under the Asia/Bangkok submit date (2.5s)
+  ✓  64 test/e2e/tc.spec.js:750:1 › TC-AUTH-1 all four roles sign in and a wrong password does not create a session (3.1s)
+  ✓  65 test/e2e/tc.spec.js:769:1 › TC-RES-1 results show 300 final rows in descending order with row evidence (1.3m)
+  ✓  66 test/e2e/tc.spec.js:801:1 › TC-SYS-1 health and build stamp match the mock deployment (1.9s)
+  ✓  67 test/e2e/tc.spec.js:816:1 › TC-SYS-2 test control API requires the correct key (994ms)
+  ✓  68 test/e2e/tc.spec.js:834:1 › TC-SYS-3 upstream rejects an invalid bearer and dispatcher requests succeed without logging credentials (8.3s)
+  ✓  69 test/e2e/tc.spec.js:850:1 › TC-SYS-4 a normal batch reaches both upstreams and telemetry exposes both rows (10.3s)
+  ✘  70 test/e2e/tc.spec.js:869:1 › TC-SYS-5 GPU failover run has zero errors from second 40 to 90 with GPU 1 restarted after 90 s (882ms)
+  ✓  71 test/e2e/tc.spec.js:887:1 › TC-MODEL-1 training artifacts meet the dataset, epoch, time and F1 requirements (1.0s)
+  ✓  72 test/e2e/tc.spec.js:909:1 › TC-SLO-1 serving reports meet p95 and error-rate limits at c1, c2 and c3 (793ms)
+  ✓  73 test/e2e/tc.spec.js:927:1 › TC-SEC-1 repository scan and test API deny requests without a key (902ms)
+  ✘  74 test/e2e/tc.spec.js:955:1 › TC-BUG-1 BUG_MODE 0 and 1 boundary-run evidence is recorded (815ms)
+
+
+  1) test/e2e/tc.spec.js:225:3 › TC-R2-3 p5_nh0_nm2_nv0.jpg => ALERT ───────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  locator('[data-testid="result-row"][data-item="p5_nh0_nm2_nv0.jpg"]').first()
+    Expected: "ALERT"
+    Received: "WARN"
+    Timeout:  60000ms
+
+    Call log:
+      - Expect "toHaveAttribute" locator('[data-testid="result-row"][data-item="p5_nh0_nm2_nv0.jpg"]').first() with timeout 60000ms
+      - waiting for locator('[data-testid="result-row"][data-item="p5_nh0_nm2_nv0.jpg"]').first()
+        12 × locator resolved to <tr data-seq="" data-unit="U1" data-upstream="" data-attempts="0" data-request-id="" data-urgent="false" data-status="QUEUED" data-original-status="" data-testid="result-row" data-item="p5_nh0_nm2_nv0.jpg" data-id="7830076a-01da-4c85-814b-d1765fd76502">…</tr>
+           - unexpected value "QUEUED"
+        45 × locator resolved to <tr data-seq="1" data-unit="U1" data-attempts="1" data-status="WARN" data-urgent="false" data-testid="result-row" data-original-status="WARN" data-item="p5_nh0_nm2_nv0.jpg" data-upstream="172.20.0.2:8201" data-id="7830076a-01da-4c85-814b-d1765fd76502" data-request-id="c51ad93b905047b3e4147f7a8fa46b91">…</tr>
+           - unexpected value "WARN"
+        - waiting for "http://127.0.0.1:3430/results" navigation to finish...
+        - navigated to "http://127.0.0.1:3430/results"
+        65 × locator resolved to <tr data-seq="1" data-unit="U1" data-attempts="1" data-status="WARN" data-urgent="false" data-testid="result-row" data-original-status="WARN" data-item="p5_nh0_nm2_nv0.jpg" data-upstream="172.20.0.2:8201" data-id="7830076a-01da-4c85-814b-d1765fd76502" data-request-id="c51ad93b905047b3e4147f7a8fa46b91">…</tr>
+           - unexpected value "WARN"
+
+
+      227 |     await upload(page, [imageFile(filename)]);
+      228 |     const item = page.locator(`[data-testid="result-row"][data-item="${filename}"]`).first();
+    > 229 |     await expect(item).toHaveAttribute('data-status', status, { timeout: 60_000 });
+          |                        ^
+      230 |     await expect(item).toHaveAttribute('data-unit', 'U1');
+      231 |     await expect(item).toHaveAttribute('data-urgent', 'false');
+      232 |   });
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:229:24
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../pwA-bug-out/test-e2e-tc-TC-R2-3-p5-nh0-nm2-nv0-jpg-ALERT/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../pwA-bug-out/test-e2e-tc-TC-R2-3-p5-nh0-nm2-nv0-jpg-ALERT/error-context.md
+
+  2) test/e2e/tc.spec.js:225:3 › TC-R4-5 p16_nh0_nm0_nv0.jpg => INVALID ────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  locator('[data-testid="result-row"][data-item="p16_nh0_nm0_nv0.jpg"]').first()
+    Expected: "INVALID"
+    Received: "OK"
+    Timeout:  60000ms
+
+    Call log:
+      - Expect "toHaveAttribute" locator('[data-testid="result-row"][data-item="p16_nh0_nm0_nv0.jpg"]').first() with timeout 60000ms
+      - waiting for locator('[data-testid="result-row"][data-item="p16_nh0_nm0_nv0.jpg"]').first()
+        12 × locator resolved to <tr data-seq="" data-unit="U1" data-upstream="" data-attempts="0" data-request-id="" data-urgent="false" data-status="QUEUED" data-original-status="" data-testid="result-row" data-item="p16_nh0_nm0_nv0.jpg" data-id="c1ca275a-16a2-4af5-ac86-644dbcccdb17">…</tr>
+           - unexpected value "QUEUED"
+        45 × locator resolved to <tr data-seq="1" data-unit="U1" data-status="OK" data-attempts="1" data-urgent="false" data-testid="result-row" data-original-status="OK" data-item="p16_nh0_nm0_nv0.jpg" data-upstream="172.20.0.2:8201" data-id="c1ca275a-16a2-4af5-ac86-644dbcccdb17" data-request-id="1eb04ef78d242c947b1dcee4b1770de3">…</tr>
+           - unexpected value "OK"
+        - waiting for "http://127.0.0.1:3430/results" navigation to finish...
+        - navigated to "http://127.0.0.1:3430/results"
+        65 × locator resolved to <tr data-seq="1" data-unit="U1" data-status="OK" data-attempts="1" data-urgent="false" data-testid="result-row" data-original-status="OK" data-item="p16_nh0_nm0_nv0.jpg" data-upstream="172.20.0.2:8201" data-id="c1ca275a-16a2-4af5-ac86-644dbcccdb17" data-request-id="1eb04ef78d242c947b1dcee4b1770de3">…</tr>
+           - unexpected value "OK"
+
+
+      227 |     await upload(page, [imageFile(filename)]);
+      228 |     const item = page.locator(`[data-testid="result-row"][data-item="${filename}"]`).first();
+    > 229 |     await expect(item).toHaveAttribute('data-status', status, { timeout: 60_000 });
+          |                        ^
+      230 |     await expect(item).toHaveAttribute('data-unit', 'U1');
+      231 |     await expect(item).toHaveAttribute('data-urgent', 'false');
+      232 |   });
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:229:24
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../pwA-bug-out/test-e2e-tc-TC-R4-5-p16-nh0-nm0-nv0-jpg-INVALID/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../pwA-bug-out/test-e2e-tc-TC-R4-5-p16-nh0-nm0-nv0-jpg-INVALID/error-context.md
+
+  3) test/e2e/tc.spec.js:225:3 › TC-PRI-1 p16_nh1_nm0_nv0.jpg => INVALID ───────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  locator('[data-testid="result-row"][data-item="p16_nh1_nm0_nv0.jpg"]').first()
+    Expected: "INVALID"
+    Received: "ALERT"
+    Timeout:  60000ms
+
+    Call log:
+      - Expect "toHaveAttribute" locator('[data-testid="result-row"][data-item="p16_nh1_nm0_nv0.jpg"]').first() with timeout 60000ms
+      - waiting for locator('[data-testid="result-row"][data-item="p16_nh1_nm0_nv0.jpg"]').first()
+        12 × locator resolved to <tr data-seq="" data-unit="U1" data-upstream="" data-attempts="0" data-request-id="" data-urgent="false" data-status="QUEUED" data-original-status="" data-testid="result-row" data-item="p16_nh1_nm0_nv0.jpg" data-id="6e4d229d-fd97-43a7-b5bf-45dfccc64688">…</tr>
+           - unexpected value "QUEUED"
+        21 × locator resolved to <tr data-seq="1" data-unit="U1" data-attempts="1" data-urgent="false" data-status="ALERT" data-testid="result-row" data-original-status="ALERT" data-item="p16_nh1_nm0_nv0.jpg" data-upstream="172.20.0.2:8201" data-id="6e4d229d-fd97-43a7-b5bf-45dfccc64688" data-request-id="560859920418f92dea193e6aa11db2b5">…</tr>
+           - unexpected value "ALERT"
+        - waiting for "http://127.0.0.1:3430/results" navigation to finish...
+        - navigated to "http://127.0.0.1:3430/results"
+        89 × locator resolved to <tr data-seq="1" data-unit="U1" data-attempts="1" data-urgent="false" data-status="ALERT" data-testid="result-row" data-original-status="ALERT" data-item="p16_nh1_nm0_nv0.jpg" data-upstream="172.20.0.2:8201" data-id="6e4d229d-fd97-43a7-b5bf-45dfccc64688" data-request-id="560859920418f92dea193e6aa11db2b5">…</tr>
+           - unexpected value "ALERT"
+
+
+      227 |     await upload(page, [imageFile(filename)]);
+      228 |     const item = page.locator(`[data-testid="result-row"][data-item="${filename}"]`).first();
+    > 229 |     await expect(item).toHaveAttribute('data-status', status, { timeout: 60_000 });
+          |                        ^
+      230 |     await expect(item).toHaveAttribute('data-unit', 'U1');
+      231 |     await expect(item).toHaveAttribute('data-urgent', 'false');
+      232 |   });
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:229:24
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../pwA-bug-out/test-e2e-tc-TC-PRI-1-p16-nh1-nm0-nv0-jpg-INVALID/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../pwA-bug-out/test-e2e-tc-TC-PRI-1-p16-nh1-nm0-nv0-jpg-INVALID/error-context.md
+
+  4) test/e2e/tc.spec.js:321:1 › TC-G3-3 urgent batch of six is rejected atomically ────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('submit-error')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('submit-error') with timeout 5000ms
+      - waiting for getByTestId('submit-error')
+        14 × locator resolved to <p role="alert" class="error" data-testid="submit-error"></p>
+           - unexpected value "hidden"
+
+
+      63 |   const response = await responsePromise;
+      64 |   if (!expectAccepted) {
+    > 65 |     await expect(page.getByTestId('submit-error')).toBeVisible();
+         |                                                    ^
+      66 |     return response;
+      67 |   }
+      68 |   expect(response.status()).toBe(201);
+        at upload (/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:65:52)
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:324:20
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../pwA-bug-out/test-e2e-tc-TC-G3-3-urgent-83f06--six-is-rejected-atomically/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../pwA-bug-out/test-e2e-tc-TC-G3-3-urgent-83f06--six-is-rejected-atomically/error-context.md
+
+  5) test/e2e/tc.spec.js:869:1 › TC-SYS-5 GPU failover run has zero errors from second 40 to 90 with GPU 1 restarted after 90 s 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 90
+    Received:    43.754
+
+      881 |   expect(stopS).toBeGreaterThanOrEqual(29);
+      882 |   expect(stopS).toBeLessThanOrEqual(31);
+    > 883 |   expect(restartS).toBeGreaterThanOrEqual(90);
+          |                    ^
+      884 |   expect(fo.errors_40_90).toBe(0);
+      885 | });
+      886 |
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:883:20
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../pwA-bug-out/test-e2e-tc-TC-SYS-5-GPU-f-221ab--GPU-1-restarted-after-90-s/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../pwA-bug-out/test-e2e-tc-TC-SYS-5-GPU-f-221ab--GPU-1-restarted-after-90-s/error-context.md
+
+  6) test/e2e/tc.spec.js:955:1 › TC-BUG-1 BUG_MODE 0 and 1 boundary-run evidence is recorded ───────
+
+    Error: TC-BUG-1 requires separate BUG_MODE=0 and BUG_MODE=1 suite results; no BUG-HUNT.md exists and changing the running container mode is outside this run.
+
+      960 |     ['BUG_MODE=1 suite result', 'missing'], ['BUG-HUNT.md', fs.existsSync(bughunt) ? bughunt : 'missing'],
+      961 |   ]);
+    > 962 |   if (!fs.existsSync(bughunt)) throw new Error('TC-BUG-1 requires separate BUG_MODE=0 and BUG_MODE=1 suite results; no BUG-HUNT.md exists and changing the running container mode is outside this run.');
+          |                                      ^
+      963 |   const report = fs.readFileSync(bughunt, 'utf8');
+      964 |   expect(report).toMatch(/BUG_MODE=0/);
+      965 |   expect(report).toMatch(/BUG_MODE=1/);
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:962:38
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../pwA-bug-out/test-e2e-tc-TC-BUG-1-BUG-M-770a0-ry-run-evidence-is-recorded/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../pwA-bug-out/test-e2e-tc-TC-BUG-1-BUG-M-770a0-ry-run-evidence-is-recorded/error-context.md
+
+  6 failed
+    test/e2e/tc.spec.js:225:3 › TC-R2-3 p5_nh0_nm2_nv0.jpg => ALERT ────────────────────────────────
+    test/e2e/tc.spec.js:225:3 › TC-R4-5 p16_nh0_nm0_nv0.jpg => INVALID ─────────────────────────────
+    test/e2e/tc.spec.js:225:3 › TC-PRI-1 p16_nh1_nm0_nv0.jpg => INVALID ────────────────────────────
+    test/e2e/tc.spec.js:321:1 › TC-G3-3 urgent batch of six is rejected atomically ─────────────────
+    test/e2e/tc.spec.js:869:1 › TC-SYS-5 GPU failover run has zero errors from second 40 to 90 with GPU 1 restarted after 90 s 
+    test/e2e/tc.spec.js:955:1 › TC-BUG-1 BUG_MODE 0 and 1 boundary-run evidence is recorded ────────
+  68 passed (12.2m)
+exit=1

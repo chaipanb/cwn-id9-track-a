@@ -1,0 +1,43 @@
+{
+  "tag": "hw-9a-3j9y6x",
+  "base_model": "yolo11s.pt (Ultralytics, COCO-pretrained)",
+  "method": "finetune",
+  "seed": 1136990768,
+  "epochs": 60,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "image_size": 640,
+  "gpus": 1,
+  "conf_threshold": 0.19,
+  "selected_checkpoint": "best.pt = epoch 60 (highest Ultralytics fitness on the Validation Set, 114 images; test set never used)",
+  "optimizer": "AdamW",
+  "min_epochs": 10,
+  "max_epochs": 60,
+  "planned_epochs": 60,
+  "train_max_min": 20.0,
+  "stop_rule": "stop at an epoch boundary when elapsed + next epoch > TRAIN_MAX_MIN - reserve (no time=)",
+  "stop_reason": "planned epochs reached (60, fits in 20.0 min)",
+  "baseline_checkpoint": "baseline.pt = end of epoch 3 of this same run",
+  "best_epoch": 60,
+  "conf_threshold_selection": "grid 0.10-0.90 step 0.01 on the Validation Set; max f1_no_hardhat, tie -> max status_agreement, tie -> middle of tied range",
+  "conf_threshold_val_metrics": {
+    "n": 114,
+    "positives": 37,
+    "tp": 35,
+    "fp": 3,
+    "fn": 2,
+    "recall_no_hardhat": 0.946,
+    "precision_no_hardhat": 0.921,
+    "f1_no_hardhat": 0.933,
+    "status_agreement": 91.2
+  },
+  "train_seconds": 580.5,
+  "data": {
+    "train_images": 2605,
+    "val_images": 114,
+    "test_images_used": 0
+  },
+  "cuda_visible_devices": "0",
+  "status": "done",
+  "updated_utc": "2026-12-21T07:47:15.651Z"
+}

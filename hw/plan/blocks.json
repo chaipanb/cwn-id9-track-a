@@ -1,0 +1,85 @@
+{
+  "goal": "สร้างระบบ SiteGate (แทร็ก A ข้อ 7 · ป้ายเครื่อง hw-9a-3j9y6x · nonce 3j9y6xnf60ie · SEED 1136990768) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/hw9a/docs/DESIGN.md, ชุด AI เทรน YOLO11s (หยุดเองไม่เกิน 20 นาที ≥10 epoch, baseline.pt จบ epoch 3), GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, Benchmark (eval/loadgen/failover), Live Training Dashboard, สคริปต์รันอัตโนมัติบนเครื่องเช่า และชุดทดสอบ Playwright ≥30 Test Case",
+  "name": "hw9a-sitegate",
+  "blocks": [
+    {
+      "id": "B01", "title": "โครงโปรเจกต์ Docker Compose, .env.example และ Next.js scaffold", "size": "S",
+      "depends_on": [], "skill": "cyolo", "difficulty": 2, "output": "docker-compose.yml",
+      "done": "docker-compose.yml มี 5 service ชื่อ web (พอร์ต 3430), db, nginx, mock-ai-0, mock-ai-1 และ .env.example (AI_MODE=mock, ENABLE_TEST_API=1, TEST_KEY=hw-test-key, BUG_MODE=0, MOCK_DELAY_MS=200, STUDENT_TAG=hw-9a-3j9y6x) พร้อม web/package.json, web/Dockerfile, tsconfig.json, next.config.mjs, .gitignore ที่กัน .env",
+      "detail": "อ้างอิง /workspace/hw9a/docs/DESIGN.md (ส่วนข้อกำหนดของเว็บเพื่อการตรวจ) และ /workspace/hw9a/ref/app/docker-compose.yml: เปิดเว็บที่พอร์ต 3430, mount ./logs สำหรับ nginx_access.log, ตั้งค่าให้ cp .env.example .env && docker compose up -d --build รันโหมดจำลองได้ทันทีและ /api/health ตอบภายใน 600 วินาที (ใช้ healthcheck ของ db และ depends_on), สร้าง Next.js + TypeScript ใน web/ ห้ามใส่ secret จริง"
+    },
+    {
+      "id": "B02", "title": "โลโก้ SiteGate (PNG)", "size": "S",
+      "depends_on": [], "skill": "image", "difficulty": 1, "output": "web/public/logo.png",
+      "done": "ไฟล์ PNG โลโก้ SiteGate รูปหมวกนิรภัยกับประตูไซต์ก่อสร้าง โทนสีส้มนิรภัยและเทาเข้ม เรียบสะอาด ใช้บนแถบนำทางได้",
+      "detail": "โลโก้สี่เหลี่ยมจัตุรัสแบบ flat icon สำหรับเว็บตรวจอุปกรณ์ความปลอดภัยหน้าประตูไซต์ ไม่มีข้อความ พื้นหลังเรียบ"
+    },
+    {
+      "id": "B03", "title": "PostgreSQL Schema, Migration และ Seed บัญชีทดสอบ", "size": "M",
+      "depends_on": ["B01"], "skill": "cyolo", "difficulty": 2, "output": "web/db/schema.sql",
+      "done": "web/db/schema.sql, web/db/migrate.ts, web/db/seed.ts และ web/lib/db.ts ครบทุกตารางตาม ER ใน DESIGN.md และ seed หน่วย U1/U2 กับ 4 บัญชี (staff1 U1, staff2 U2, reviewer1, admin1 รหัส Hw-test-pass) แบบ idempotent รันอัตโนมัติตอน web start",
+      "detail": "อ้างอิง /workspace/hw9a/docs/DESIGN.md (ER) และ /workspace/hw9a/ref/app/web: ตาราง units, users, sessions, batches, items (status, original_status, seq, attempts, urgent, submit_date ตาม Asia/Bangkok, file name, image bytes หรือ path, raw, answer P/NH/NM/NV, x_upstream, x_request_id), overrides (append-only: เดิม/ใหม่/ผู้แก้/เวลา/เหตุผล), dispatcher_state (paused, next_seq, urgent_streak), upstream_stats และดัชนี Outbox"
+    },
+    {
+      "id": "B04", "title": "กติกา R1-R4, G1-G12, BUG_MODE=1, RBAC และ Unit Tests", "size": "M",
+      "depends_on": ["B01"], "skill": "review", "worker": "yolo", "max_rounds": 2, "difficulty": 3, "output": "web/lib/rules.ts",
+      "done": "web/lib/rules.ts เป็นแหล่งเดียวของกติกา R1-R4 (SiteGate) + G7, G1-G3, G6 Retry-After, G8, G9, G10 และ BUG_MODE=1 (3 บั๊กตาม BUGS-SECRET.md) พร้อม web/lib/auth.ts, web/lib/access.ts, web/lib/report.ts และ web/tests/rules.test.ts ที่ตรวจค่าขอบทุกจุดในตารางค่าขอบของ /workspace/hw9a/spec/07_sitegate.md ผ่านครบ",
+      "detail": "อ้างอิง /workspace/hw9a/spec/07_sitegate.md หัวข้อ 5 และ /workspace/hw9a/docs/REQUIREMENTS.md, /workspace/hw9a/docs/BUGS-SECRET.md: evaluateStatus({P,NH,NM,NV}) ตาม R1 NH>=1 ALERT, R2 NM=1 WARN NM>=2 ALERT, R3 NV>=1 และ NV*100<=50*P WARN, NV*100>50*P ALERT, R4 P=0 หรือ P>=16 INVALID, ลำดับ INVALID>ALERT>WARN>OK (G7) เทียบด้วยจำนวนเต็ม; G8 นับ Unicode code point หลัง trim >=10; G9 ปัดครึ่งขึ้น 1 ตำแหน่ง NA เมื่อหาร 0; G10 ok*1000 < 900*denom (ต่ำกว่า 90.0 แดง) เทียบจำนวนเต็มหลังปัด; G6 Retry-After = max(60, ceil((P+n-200)/8)*60); บั๊กทำงานเฉพาะ BUG_MODE=1 ห้ามมีคำใบ้ในโค้ด"
+    },
+    {
+      "id": "B05", "title": "Mock AI Servers (mock-ai-0/1) และ NGINX โหมดจำลอง", "size": "S",
+      "depends_on": ["B01"], "skill": "cyolo", "difficulty": 2, "output": "nginx/nginx.conf",
+      "done": "nginx/nginx.conf ใช้ least_conn + proxy_next_upstream error timeout non_idempotent + max_fails/fail_timeout + client_max_body_size 32m + add_header X-Request-Id/X-Upstream + log_format hw ที่ลงท้าย hw-9a-3j9y6x เขียน /var/log/nginx/nginx_access.log (mount เป็น logs/nginx_access.log) และ mock-ai/server.js ตอบตามชื่อไฟล์ p<P>_nh<NH>_nm<NM>_nv<NV> (มีส่วนต่อท้ายได้) ค่าตั้งต้น p3_nh0_nm0_nv0, poison=500 เสมอ, fail2=500 สองครั้งแรก, MOCK_DELAY_MS, ตรวจ Bearer key",
+      "detail": "อ้างอิง /workspace/hw9a/docs/DESIGN.md (API contract) และ /workspace/hw9a/spec/README.md หัวข้อรูปแบบล็อก NGINX: mock คืน JSON รูปแบบเดียวกับ GPU server คือ raw {boxes:[{cls,conf,xyxy}], conf_threshold, imgsz} ที่นับแล้วได้ P/NH/NM/NV ตามชื่อไฟล์ (สร้างกรอบปลอมตามจำนวน ใช้ชื่อคลาส Person, NO-Hardhat, NO-Mask, NO-Safety Vest), นับครั้งของ fail2 ต่อ item ด้วย header X-Item-Id หรือ X-Attempt, ภาพส่งเป็น multipart field file พร้อมชื่อไฟล์เดิม"
+    },
+    {
+      "id": "B06", "title": "Outbox Dispatcher (G4 4:1, G5 Retry 3x, Telemetry)", "size": "L",
+      "depends_on": ["B03", "B04", "B05"], "skill": "review", "worker": "yolo", "max_rounds": 2, "difficulty": 3, "output": "web/dispatcher/index.ts",
+      "done": "web/dispatcher/index.ts หยิบงานด้วย FOR UPDATE SKIP LOCKED ตาม G4 (ด่วนก่อน, ด่วนติดกันไม่เกิน 4 เมื่อมีปกติรอ), กำหนด data-seq เฉพาะครั้งแรก เพิ่มทีละ 1 ทั้งระบบ, ลองซ้ำตาม G5 ไม่เกิน 3 ครั้ง (HTTP≠200 หรือเกิน 60 วินาที) แล้ว ERROR, คำนวณสถานะด้วย rules.ts, บันทึก X-Request-Id/X-Upstream จาก header จริง และอัปเดต upstream_stats; ชุด 30 รายการได้สถานะสุดท้ายภายใน 60 วินาทีในโหมดจำลอง (ทำงานขนานหลาย worker)",
+      "detail": "อ้างอิง /workspace/hw9a/docs/DESIGN.md (Outbox/Dispatcher) และ /workspace/hw9a/ref/app/web: รองรับ pause/resume จาก dispatcher_state, เรียก AI_BASE_URL + Authorization: Bearer AI_API_KEY, แยก X-Upstream ที่มีหลายค่าคั่นด้วยจุลภาคเพื่ออัปเดต up/down ของแต่ละ upstream สำหรับ /telemetry (down เมื่อคำขอล่าสุดล้มหรือไม่มีคำตอบ 30 วินาทีขณะที่ตัวอื่นมี), รันเป็น background loop ใน web container โดยไม่เพิ่ม service ใหม่"
+    },
+    {
+      "id": "B07", "title": "Next.js API Routes ทั้งหมด", "size": "L",
+      "depends_on": ["B03", "B04"], "skill": "yolo", "difficulty": 3, "output": "web/app/api/submit/route.ts",
+      "done": "ครบ: /api/health (200 {status:ok}), /api/auth/login|logout|me, /api/submit (atomic G1-G3, G2 magic bytes JPG/PNG และ ≤ 5,242,880 ไบต์, G6 429 + Retry-After โดย urgent ไม่ถูกนับ), /api/results, /api/results/[id]/override (G8 ผู้ตรวจทานเท่านั้น), /api/report และ CSV (G11 คอลัมน์ date,unit,total,ok,warn,alert,invalid,error,ok_rate), /api/telemetry, /api/test/reset และ /api/test/dispatcher (ต้องมี X-Test-Key และ ENABLE_TEST_API=1)",
+      "detail": "อ้างอิง /workspace/hw9a/docs/DESIGN.md และ /workspace/hw9a/docs/REQUIREMENTS.md: ปฏิเสธทั้งชุดโดยไม่บันทึกรายการใด, ใช้ pg_advisory_xact_lock สำหรับ G6, RBAC ตาม G12 ทุก route (ไม่มีสิทธิ์ → 403), reset ล้างรายการทั้งหมดคงบัญชี ตั้ง next_seq=0 และเปิด dispatcher, report ใช้วันที่ส่งตาม Asia/Bangkok และสถานะหลังแก้"
+    },
+    {
+      "id": "B08", "title": "หน้าเว็บ UI ทุกเส้นทาง พร้อม data-testid และ build-stamp", "size": "L",
+      "depends_on": ["B02", "B07"], "skill": "yolo", "difficulty": 3, "output": "web/app/results/page.tsx",
+      "done": "ครบ /login, /submit, /results (หน้าเดียว ≥300 แถว รายการใหม่อยู่บน + กล่องแก้ผล), /report (ค่าเริ่มต้นวันนี้ Asia/Bangkok + ปุ่ม CSV), /telemetry และ build-stamp ทุกหน้า (STUDENT_TAG, AI_MODE, commit สั้น, เวลา UTC, instance id เมื่อ AI_MODE=gpu) โดย data-testid และ data-* ตรงตารางในส่วนที่ 4 ของข้อกำหนดของเว็บทุกตัว",
+      "detail": "อ้างอิง /workspace/hw9a/docs/DESIGN.md ส่วนที่ 4: login-*, submit-files (multiple), submit-urgent, submit-send, submit-error, result-row (data-item ชื่อไฟล์, data-unit, data-urgent, data-status, data-original-status, data-seq, data-attempts, data-upstream, data-request-id), override-open/status/reason/submit/error, report-date/row (data-unit, data-ok-rate, data-alert red|none, data-total, data-n-*), report-export-csv, telemetry-pending, upstream-row (data-upstream, data-state up|down, data-count); ผู้ไม่มีสิทธิ์ถูกพากลับ /login หรือ 403; ใช้ /logo.png; รีเฟรชผลอัตโนมัติ"
+    },
+    {
+      "id": "B09", "title": "เตรียมข้อมูล เทรน YOLO11s (หยุดเอง ≤20 นาที) และวัด Validation", "size": "L",
+      "depends_on": ["B01"], "skill": "yolo", "difficulty": 3, "output": "ai/train/train.py",
+      "done": "มี ai/train/prepare_data.py (ดาวน์โหลด construction-site-safety รุ่น 28 รูปแบบ YOLO ด้วย ROBOFLOW_API_KEY จาก env, ใช้ train 2,605 และ valid 114 ห้ามแตะ test, เขียน results/train/data.yaml, split.json {train,val:[{id,sha256}]}, DATA-CARD.md นับกรอบต่อคลาสและภาพบวก NO-Hardhat), ai/train/train.py (seed 1136990768 ทุกไลบรารี, ≥10 epoch, หยุดเองเมื่อครบเวลา TRAIN_MAX_MIN=20 ที่ขอบ epoch โดยไม่ใช้ time=, คัดลอก baseline.pt หลัง epoch 3 บันทึกแล้ว, best.pt, เขียน train-log.csv ทุก step, val-log.csv ทุก epoch, curves.png, train-config.json, model-card.json ลง ~/hw/results/train ขณะรัน) และ ai/train/eval_val.py (val_predictions.jsonl ของ baseline และ trained + f1_no_hardhat/recall/precision/status_agreement)",
+      "detail": "อ้างอิง /workspace/hw9a/spec/07_sitegate.md หัวข้อ 2-3, 6-7, 10, /workspace/hw9a/spec/README.md หัวข้อรูปแบบของไฟล์ผลและข้อควรระวังบนเครื่องที่เช่า และโค้ด /workspace/hw9a/ref/lab1_yolo: อ้างคลาสด้วยชื่อ (Person, NO-Hardhat, NO-Mask, NO-Safety Vest) ไม่ใช่เลข, ทุกบรรทัดของ train-log.csv (tag,ts_utc,step,epoch,train_loss,lr,gpu_mem_mb) และ val-log.csv (tag,ts_utc,epoch,step,val_loss,val_metric) มี tag=hw-9a-3j9y6x, train-config.json มี conf_threshold ค่าเดียวที่เลือกจาก validation, model-card.json มี sha256/bytes ของ best.pt และ baseline.pt, เขียน weights ลง ~/hw/results/train/weights/, ใช้ GPU 1 ใบ (CUDA_VISIBLE_DEVICES=0)"
+    },
+    {
+      "id": "B10", "title": "GPU Serving: FastAPI Micro-batching, NGINX c1/c2/c3 และ cluster.sh", "size": "M",
+      "depends_on": ["B01"], "skill": "cyolo", "difficulty": 3, "output": "ai/serving/cluster.sh",
+      "done": "มี ai/serving/server.py (FastAPI micro-batch MAX_BATCH/รอ 5ms, โหลด MODEL_PATH, คืน raw.boxes ทุกกรอบ conf≥0.10 พิกเซลภาพต้นฉบับ + conf_threshold + imgsz), ai/serving/nginx.conf (c3: 8101-8104 และ 8201-8204, ตรวจ API key จากไฟล์ include ที่ไม่ commit, least_conn, proxy_next_upstream error timeout non_idempotent, log_format hw ลงท้าย hw-9a-3j9y6x, access_log/error_log ที่ /root/hw/results/serving/), nginx_c1.conf (8101 MAX_BATCH=1), nginx_c2.conf (8101 micro-batch) และ ai/serving/cluster.sh (start c1|c2|c3|baseline, stop, kill-gpu1, status)",
+      "detail": "อ้างอิง /workspace/hw9a/ref/app/ai/serving/ และ /workspace/hw9a/ref/lab6: CUDA_VISIBLE_DEVICES=0 สำหรับพอร์ต 81xx และ =1 สำหรับ 82xx, ไฟล์ conf ที่ commit ต้องไม่มี key จริง, upstream ทุกตัว 127.0.0.1, ล็อกเป็นไฟล์เดียวต่อเนื่องห้ามหมุน, error_log ระดับ warn"
+    },
+    {
+      "id": "B11", "title": "สคริปต์วัดชุดลับ, Loadgen, Failover, Live Dashboard และ run_gpu.sh อัตโนมัติ", "size": "L",
+      "depends_on": ["B09", "B10"], "skill": "yolo", "difficulty": 3, "output": "ai/bench/loadgen.py",
+      "done": "มี ai/bench/eval_hidden.py (ยิงผ่าน http://127.0.0.1:8080 ตาม ORDER จาก nonce พร้อมกัน 4 คำขอ → quality/baseline_predictions.jsonl, predictions.jsonl ตาม schema), ai/bench/loadgen.py (closed-loop ขั้น 1,2,4,8,16,32,48,64,96,128,192,256, warm-up 10s + วัด 60s, หยุดเมื่อไม่ผ่าน SLO p95≤500ms และ error<1% 2 ขั้นติด → loadgen_raw.jsonl + summary.json ด้วย nearest-rank), ai/bench/failover_test.py (90 วินาที หยุดกลุ่ม 82xx ที่วินาที 30 → failover_timeline.json), app/dashboard/ (เว็บ 1280x720 4 ช่อง + capture.py จับภาพทุก 20 วินาทีด้วย storage state จาก env VAST_STATE เบลออีเมล ยอดเงิน key แล้ว scp ขึ้นเครื่องเช่า) และ ai/run_gpu.sh ที่รันทุกช่วงอัตโนมัติพร้อมเขียน ~/hw/PHASE",
+      "detail": "อ้างอิง /workspace/hw9a/spec/README.md หัวข้อ การวัดคุณภาพบนชุดวัดผลลับ, การวัด Serving, Failover, ระบบหลักฐาน ขั้นที่ 2-5 และรูปแบบของไฟล์ผล: request_id และ x_upstream มาจาก header ที่ NGINX ส่งกลับเท่านั้น, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')), ผู้ใช้ u ครั้งที่ j ใช้ ORDER[(u+j)%len], ทุกบรรทัดมี tag, เวลา UTC ISO มิลลิวินาที, error ที่ตอบไม่สำเร็จ answer=null ห้ามตัดทิ้ง, run_gpu.sh มีลำดับ setup→train→eval→serve→load→failover และหยุดรอคำสั่งก่อน teardown, ห้ามรัน upstream นอก 127.0.0.1"
+    },
+    {
+      "id": "B12", "title": "ชุดทดสอบ Playwright ≥30 Test Case พร้อม GIF", "size": "L",
+      "depends_on": ["B07"], "skill": "cyolo", "difficulty": 3, "output": "test/e2e/tc.spec.js",
+      "done": "test/e2e/ มี Playwright spec ครอบคลุม ≥30 Test Case (รวม TC-R1-1..3, TC-R2-1..4, TC-R3-1..3, TC-R4-1..6, TC-PRI-1, TC-MOCK-1 และ G1-G12) ใช้ data-testid ตามข้อกำหนด, สร้างไฟล์ภาพทดสอบด้วยชื่อตามรูปแบบจำลอง, บันทึกวิดีโอแล้วแปลงเป็น evidence/gif/TC-*.gif (10 fps กว้าง 960 ≤3MB ≤20s) และสคริปต์ run-tests.sh",
+      "detail": "อ้างอิง /workspace/hw9a/spec/07_sitegate.md หัวข้อ 9 และ /workspace/hw9a/docs/TEST-DATA.md และ /workspace/hw9a/ref/example_web/e2e: ใช้ /api/test/reset และ /api/test/dispatcher กับ X-Test-Key: hw-test-key, รองรับ BASE_URL=http://127.0.0.1:3430, ใช้ ffmpeg แปลง webm เป็น gif"
+    },
+    {
+      "id": "B13", "title": "รวมระบบ รัน Docker Compose โหมดจำลอง และ Smoke Test", "size": "M",
+      "depends_on": ["B06", "B08", "B11", "B12"], "skill": "cyolo", "difficulty": 2, "output": "TEST.md",
+      "done": "docker compose up -d --build โหมดจำลองผ่านจริง, GET http://127.0.0.1:3430/api/health ตอบ 200 {\"status\":\"ok\"}, unit tests ผ่าน, smoke test ครบ R1-R4 ค่าขอบ, G1-G12, 2 upstream ใน logs/nginx_access.log และ stop mock-ai-1 แล้วยังได้ผล และบันทึกผลใน TEST.md",
+      "detail": "ตรวจไฟล์ทั้งหมดใน app/ ให้ครบ, แก้จุดที่เชื่อมกันไม่ได้, ห้ามใส่ secret จริง, ห้ามลบไฟล์ของบล็อกอื่น",
+      "exclusive": true
+    }
+  ]
+}

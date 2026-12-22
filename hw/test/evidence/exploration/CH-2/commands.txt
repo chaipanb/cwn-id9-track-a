@@ -1,0 +1,23 @@
+# Charter 2 — การส่งชุดและการควบคุมคิว
+# Session: playwright-cli -s=sitegate-exp; reset API ตอบ HTTP 200; ปกปิดข้อมูลรับรองและ X-Test-Key
+curl -sS -o /dev/null -w 'reset HTTP %{http_code}\n' -X POST -H 'X-Test-Key: [REDACTED]' http://127.0.0.1:3430/api/test/reset
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/login
+playwright-cli -s=sitegate-exp fill 'getByRole("textbox", { name: "ชื่อผู้ใช้" })' staff1
+playwright-cli -s=sitegate-exp fill 'getByRole("textbox", { name: "รหัสผ่าน" })' '[REDACTED]'
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "เข้าสู่ระบบ" })'
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ไฟล์ JPG หรือ PNG (สูงสุด 30 ไฟล์)" })'
+playwright-cli -s=sitegate-exp upload /tmp/sitegate-fixtures/p5_nh0_nm0_nv0.jpg /tmp/sitegate-fixtures/p5_nh0_nm0_nv0_ok.jpg /tmp/sitegate-fixtures/p5_nh0_nm0_nv0_fail2.jpg /tmp/sitegate-fixtures/p5_nh0_nm0_nv0_poison.jpg /tmp/sitegate-fixtures/p5_nh0_nm1_nv0.jpg
+playwright-cli -s=sitegate-exp check 'getByRole("checkbox", { name: "งานด่วน (สูงสุด 5 ภาพ)" })'
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ส่งตรวจ" })'
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/results
+playwright-cli -s=sitegate-exp snapshot
+# Observed: 5 urgent rows; poison ERROR/attempts=3, fail2 OK/attempts=3, other rows OK/WARN.
+playwright-cli -s=sitegate-exp screenshot --filename test/evidence/exploration/CH-2/01-urgent-results.png
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/submit
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ไฟล์ JPG หรือ PNG (สูงสุด 30 ไฟล์)" })'
+playwright-cli -s=sitegate-exp upload /tmp/sitegate-fixtures/p5_nh0_nm0_nv0.jpg /tmp/sitegate-fixtures/p5_nh0_nm0_nv0_ok.jpg /tmp/sitegate-fixtures/p5_nh0_nm0_nv0_fail2.jpg /tmp/sitegate-fixtures/p5_nh0_nm0_nv0_poison.jpg /tmp/sitegate-fixtures/p5_nh0_nm1_nv0.jpg /tmp/sitegate-fixtures/p5_nh0_nm2_nv0.jpg
+playwright-cli -s=sitegate-exp check 'getByRole("checkbox", { name: "งานด่วน (สูงสุด 5 ภาพ)" })'
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ส่งตรวจ" })'
+playwright-cli -s=sitegate-exp snapshot
+# Observed: alert “ชุดด่วนส่งได้ไม่เกิน 5 ภาพ”; no additional rows appeared.
+playwright-cli -s=sitegate-exp screenshot --filename test/evidence/exploration/CH-2/02-urgent-reject.png

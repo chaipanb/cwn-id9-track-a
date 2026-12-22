@@ -1,0 +1,36 @@
+{
+  "tag": "hw-9a-3j9y6x",
+  "base_model": "yolo11s.pt (Ultralytics, COCO-pretrained)",
+  "train_seconds": 580.5,
+  "best_epoch": 60,
+  "baseline_epoch": 3,
+  "epochs_completed": 60,
+  "seed": 1136990768,
+  "image_size": 640,
+  "conf_threshold": 0.19,
+  "classes": [
+    "Hardhat",
+    "Mask",
+    "NO-Hardhat",
+    "NO-Mask",
+    "NO-Safety Vest",
+    "Person",
+    "Safety Cone",
+    "Safety Vest",
+    "machinery",
+    "vehicle"
+  ],
+  "files": [
+    {
+      "name": "best.pt",
+      "sha256": "16b4a3ba45a72bb71a4ddb38196e355a8a1201b065a76076a0421532cef0de53",
+      "bytes": 19185299
+    },
+    {
+      "name": "baseline.pt",
+      "sha256": "1afc5f91487e8b25cb8a8e717393ddf0c212ffb53848d39722a601d7cf390ff0",
+      "bytes": 19207792
+    }
+  ],
+  "created_utc": "2026-12-21T07:47:15.670Z"
+}

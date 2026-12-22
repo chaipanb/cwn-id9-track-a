@@ -1,0 +1,23 @@
+# Charter 3 — สิทธิ์ การแก้ผล และรายงาน
+# Session: playwright-cli -s=sitegate-exp; reset API ตอบ HTTP 200; ปกปิดข้อมูลรับรองและ X-Test-Key
+curl -sS -o /dev/null -w 'reset HTTP %{http_code}\n' -X POST -H 'X-Test-Key: [REDACTED]' http://127.0.0.1:3430/api/test/reset
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/login
+# ล็อกอิน staff1 แล้วส่ง p5_nh0_nm1_nv0.jpg; จากนั้นล็อกอิน reviewer1.
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ไฟล์ JPG หรือ PNG (สูงสุด 30 ไฟล์)" })'
+playwright-cli -s=sitegate-exp upload /tmp/sitegate-fixtures/p5_nh0_nm1_nv0.jpg
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ส่งตรวจ" })'
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/results
+playwright-cli -s=sitegate-exp click 'getByRole("link", { name: "แก้ผล" })'
+playwright-cli -s=sitegate-exp snapshot
+playwright-cli -s=sitegate-exp screenshot --filename test/evidence/exploration/CH-3/01-override.png
+playwright-cli -s=sitegate-exp fill 'getByRole("textbox", { name: "เหตุผล (อย่างน้อย 10 ตัวอักษร)" })' 123456789
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "บันทึกการแก้ผล" })'
+# Observed: เหตุผลต้องยาวอย่างน้อย 10 ตัวอักษร; สถานะคง WARN.
+playwright-cli -s=sitegate-exp fill 'getByRole("textbox", { name: "เหตุผล (อย่างน้อย 10 ตัวอักษร)" })' '[10 code points surrounded by spaces]'
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "บันทึกการแก้ผล" })'
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/results
+playwright-cli -s=sitegate-exp snapshot
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/report
+playwright-cli -s=sitegate-exp snapshot
+playwright-cli -s=sitegate-exp screenshot --filename test/evidence/exploration/CH-3/02-report.png
+# Observed: result OK (แก้ผล), original WARN; report U1 total 1, OK 1, rate 100.0%, CSV link present.

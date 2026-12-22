@@ -1,0 +1,391 @@
+
+Running 74 tests using 1 worker
+
+(node:11654) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 test/e2e/tc.spec.js:223:3 › TC-R1-1 p5_nh0_nm0_nv0.jpg => OK (9.1s)
+  ✓   2 test/e2e/tc.spec.js:223:3 › TC-R1-2 p5_nh1_nm0_nv0.jpg => ALERT (7.6s)
+  ✓   3 test/e2e/tc.spec.js:223:3 › TC-R1-3 p5_nh2_nm0_nv0.jpg => ALERT (7.6s)
+  ✓   4 test/e2e/tc.spec.js:223:3 › TC-R2-1 p5_nh0_nm0_nv0_r2.jpg => OK (7.7s)
+  ✓   5 test/e2e/tc.spec.js:223:3 › TC-R2-2 p5_nh0_nm1_nv0.jpg => WARN (7.6s)
+  ✓   6 test/e2e/tc.spec.js:223:3 › TC-R2-3 p5_nh0_nm2_nv0.jpg => ALERT (7.5s)
+  ✓   7 test/e2e/tc.spec.js:223:3 › TC-R2-4 p5_nh0_nm3_nv0.jpg => ALERT (7.6s)
+  ✓   8 test/e2e/tc.spec.js:223:3 › TC-R3-1 p4_nh0_nm0_nv1.jpg => WARN (7.5s)
+  ✓   9 test/e2e/tc.spec.js:223:3 › TC-R3-2 p4_nh0_nm0_nv2.jpg => WARN (8.9s)
+  ✓  10 test/e2e/tc.spec.js:223:3 › TC-R3-3 p4_nh0_nm0_nv3.jpg => ALERT (7.7s)
+  ✓  11 test/e2e/tc.spec.js:223:3 › TC-R3-4 p4_nh0_nm0_nv0.jpg => OK (7.7s)
+  ✓  12 test/e2e/tc.spec.js:223:3 › TC-R4-1 p0_nh0_nm0_nv0.jpg => INVALID (7.6s)
+  ✓  13 test/e2e/tc.spec.js:223:3 › TC-R4-2 p1_nh0_nm0_nv0.jpg => OK (7.7s)
+  ✓  14 test/e2e/tc.spec.js:223:3 › TC-R4-3 p2_nh0_nm0_nv0.jpg => OK (9.0s)
+  ✓  15 test/e2e/tc.spec.js:223:3 › TC-R4-4 p15_nh0_nm0_nv0.jpg => OK (7.9s)
+  ✓  16 test/e2e/tc.spec.js:223:3 › TC-R4-5 p16_nh0_nm0_nv0.jpg => INVALID (7.6s)
+  ✓  17 test/e2e/tc.spec.js:223:3 › TC-R4-6 p17_nh0_nm0_nv0.jpg => INVALID (7.9s)
+  ✓  18 test/e2e/tc.spec.js:223:3 › TC-PRI-1 p16_nh1_nm0_nv0.jpg => INVALID (9.1s)
+  ✓  19 test/e2e/tc.spec.js:223:3 › TC-MOCK-1 gate.jpg => OK (7.6s)
+  ✓  20 test/e2e/tc.spec.js:223:3 › TC-MOCK-2 p6_nh0_nm1_nv3_a.jpg => WARN (7.9s)
+  ✓  21 test/e2e/tc.spec.js:233:1 › TC-G1-1 empty normal batch is rejected atomically (1.8s)
+  ✓  22 test/e2e/tc.spec.js:240:1 › TC-G1-2 normal batch of one is accepted (2.1s)
+  ✓  23 test/e2e/tc.spec.js:247:3 › TC-G1-3 normal batch of 29 is accepted (10.3s)
+  ✓  24 test/e2e/tc.spec.js:247:3 › TC-G1-4 normal batch of 30 is accepted (9.0s)
+  ✓  25 test/e2e/tc.spec.js:256:1 › TC-G1-5 normal batch of 31 is rejected atomically (1.7s)
+  ✓  26 test/e2e/tc.spec.js:264:1 › TC-G1-6 normal batch of two is accepted with final OK rows (8.4s)
+  ✓  27 test/e2e/tc.spec.js:276:1 › TC-G2-1 JPEG one byte below 5 MiB is accepted (3.1s)
+  ✓  28 test/e2e/tc.spec.js:282:1 › TC-G2-2 JPEG exactly 5 MiB is accepted (3.2s)
+  ✓  29 test/e2e/tc.spec.js:288:1 › TC-G2-3 JPEG one byte over 5 MiB rejects the whole batch (3.0s)
+  ✓  30 test/e2e/tc.spec.js:295:1 › TC-G2-4 a PNG image is accepted (2.0s)
+  ✓  31 test/e2e/tc.spec.js:301:1 › TC-G2-5 a non-image file rejects the whole batch (1.6s)
+  ✓  32 test/e2e/tc.spec.js:309:3 › TC-G3-1 urgent batch of 4 is accepted and marked urgent (2.0s)
+  ✓  33 test/e2e/tc.spec.js:309:3 › TC-G3-2 urgent batch of 5 is accepted and marked urgent (2.1s)
+  ✓  34 test/e2e/tc.spec.js:319:1 › TC-G3-3 urgent batch of six is rejected atomically (1.9s)
+  ✓  35 test/e2e/tc.spec.js:327:1 › TC-G4-1 dispatcher enforces urgent four to one with normal work waiting (10.2s)
+  ✓  36 test/e2e/tc.spec.js:352:1 › TC-G4-2 urgent work may run six consecutively when no normal item waits (9.1s)
+  ✓  37 test/e2e/tc.spec.js:368:1 › TC-G5-1 mock retries fail2 twice and poison exactly three times (8.5s)
+  ✓  38 test/e2e/tc.spec.js:382:1 › TC-G5-2 resubmitting poison creates a fresh three-attempt ERROR row (14.6s)
+  ✓  39 test/e2e/tc.spec.js:402:1 › TC-G6-1 normal queue accepts P plus n equal to 199 (6.7s)
+  ✓  40 test/e2e/tc.spec.js:410:1 › TC-G6-2 normal queue accepts P plus n equal to 200 (7.5s)
+  ✓  41 test/e2e/tc.spec.js:418:1 › TC-G6-3 item 201 returns HTTP 429 and Retry-After 60 (7.4s)
+  ✘  42 test/e2e/tc.spec.js:430:1 › TC-G6-4 Retry-After is 60, 120 and 180 at P plus n 208, 209 and 217 (5.8s)
+(node:20148) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  43 test/e2e/tc.spec.js:443:1 › TC-G6-5 urgent five is accepted while normal pending remains 200 (7.7s)
+(node:20759) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  44 test/e2e/tc.spec.js:460:3 › TC-G7-1 G7 precedence gives ALERT for p5_nh0_nm1_nv3.jpg (7.8s)
+  ✓  45 test/e2e/tc.spec.js:460:3 › TC-G7-2 G7 precedence gives WARN for p5_nh0_nm1_nv1.jpg (8.2s)
+  ✓  46 test/e2e/tc.spec.js:460:3 › TC-G7-3 G7 precedence gives INVALID for p0_nh0_nm0_nv1.jpg (8.0s)
+  ✓  47 test/e2e/tc.spec.js:477:1 › TC-G8-1 reviewer override rejects a nine code point reason (9.9s)
+  ✓  48 test/e2e/tc.spec.js:488:1 › TC-G8-2 reviewer override accepts a trimmed ten code point reason (8.8s)
+  ✓  49 test/e2e/tc.spec.js:498:1 › TC-G8-3 reviewer override accepts an eleven code point reason (8.6s)
+  ✘  50 test/e2e/tc.spec.js:509:1 › TC-G8-4 staff and admin cannot override through UI or a replayed server action (9.1s)
+(node:23735) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  51 test/e2e/tc.spec.js:545:1 › TC-G9-1 report excludes INVALID and ERROR from OK rate and exports CSV (5.7s)
+  ✓  52 test/e2e/tc.spec.js:573:3 › TC-G10-1 report ok rate 89.9 gives alert red (8.3s)
+  ✓  53 test/e2e/tc.spec.js:573:3 › TC-G10-2 report ok rate 90.0 gives alert none (5.1s)
+  ✓  54 test/e2e/tc.spec.js:573:3 › TC-G10-3 report ok rate 90.1 gives alert none (8.1s)
+  ✓  55 test/e2e/tc.spec.js:586:1 › TC-G11-1 CSV header and U1 report row match the displayed report (3.1s)
+  ✓  56 test/e2e/tc.spec.js:606:1 › TC-G12-1 staff2 cannot see staff1 U1 results (2.5s)
+  ✓  57 test/e2e/tc.spec.js:614:1 › TC-G12-2 staff1 is denied telemetry (1.7s)
+  ✓  58 test/e2e/tc.spec.js:622:1 › TC-G12-3 admin1 cannot submit or override results (10.2s)
+  ✓  59 test/e2e/tc.spec.js:644:1 › TC-G12-4 reviewer1 sees U1 and U2 results and reports (5.4s)
+  ✓  60 test/e2e/tc.spec.js:659:1 › TC-G9-2 report rate uses overridden status (11.2s)
+  ✓  61 test/e2e/tc.spec.js:687:1 › TC-G9-3 report shows NA and no alert when denominator is zero (9.1s)
+  ✓  62 test/e2e/tc.spec.js:701:1 › TC-G9-4 report rate rounds half up at 89.94, 89.95 and 89.96 (1.4s)
+  ✘  63 test/e2e/tc.spec.js:717:1 › TC-G9-5 report date is Asia/Bangkok and previous day can be selected (8.6s)
+(node:28972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  64 test/e2e/tc.spec.js:731:1 › TC-AUTH-1 all four roles sign in and a wrong password does not create a session (9.4s)
+(node:29626) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  65 test/e2e/tc.spec.js:749:1 › TC-RES-1 results show 300 final rows in descending order with row evidence (1.3m)
+  ✘  66 test/e2e/tc.spec.js:781:1 › TC-SYS-1 health and build stamp match the mock deployment (2.6s)
+(node:32554) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  67 test/e2e/tc.spec.js:796:1 › TC-SYS-2 test control API requires the correct key (1.2s)
+  ✓  68 test/e2e/tc.spec.js:814:1 › TC-SYS-3 upstream rejects an invalid bearer and dispatcher requests succeed without logging credentials (9.4s)
+  ✘  69 test/e2e/tc.spec.js:830:1 › TC-SYS-4 a normal batch reaches both upstreams and telemetry exposes both rows (15.1s)
+(node:33278) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  70 test/e2e/tc.spec.js:847:1 › TC-SYS-5 failover evidence exists for both mock upstreams (965ms)
+(node:33548) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  71 test/e2e/tc.spec.js:862:1 › TC-MODEL-1 training artifacts meet the dataset, epoch, time and F1 requirements (1.0s)
+(node:33748) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  72 test/e2e/tc.spec.js:878:1 › TC-SLO-1 serving reports meet p95 and error-rate limits at c1, c2 and c3 (1.9s)
+(node:33989) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+fatal: not a git repository (or any of the parent directories): .git
+  ✘  73 test/e2e/tc.spec.js:896:1 › TC-SEC-1 repository scan and test API deny requests without a key (954ms)
+(node:34188) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  74 test/e2e/tc.spec.js:922:1 › TC-BUG-1 BUG_MODE 0 and 1 boundary-run evidence is recorded (903ms)
+
+
+  1) test/e2e/tc.spec.js:430:1 › TC-G6-4 Retry-After is 60, 120 and 180 at P plus n 208, 209 and 217 
+
+    TypeError: apiRequestContext.post: stream4.on is not a function
+
+      433 |   for (const [n, retryAfter] of [[8, '60'], [9, '120'], [17, '180']]) {
+      434 |     const files = Array.from({ length: n }, (_, i) => imageFile(`p5_nh0_nm0_nv0_g64_${n}_${i}.jpg`));
+    > 435 |     const response = await page.request.post('/api/submit', { multipart: { files } });
+          |                                         ^
+      436 |     expect(response.status()).toBe(429);
+      437 |     expect(response.headers()['retry-after']).toBe(retryAfter);
+      438 |     await expect(page.getByTestId('result-row')).toHaveCount(200);
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:435:41
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-G6-4-Retry--a5536-at-P-plus-n-208-209-and-217/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-G6-4-Retry--a5536-at-P-plus-n-208-209-and-217/error-context.md
+
+  2) test/e2e/tc.spec.js:443:1 › TC-G6-5 urgent five is accepted while normal pending remains 200 ──
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 205
+
+      450 |     await expect(page.locator(`[data-testid="result-row"][data-item="${file.name}"]`)).toHaveAttribute('data-urgent', 'true');
+      451 |   }
+    > 452 |   expect(await pendingCountAsAdmin(page)).toBe(200);
+          |                                           ^
+      453 | });
+      454 |
+      455 | for (const [id, filename, status] of [
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:452:43
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-G6-5-urgent-599ec--normal-pending-remains-200/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-G6-5-urgent-599ec--normal-pending-remains-200/error-context.md
+
+  3) test/e2e/tc.spec.js:509:1 › TC-G8-4 staff and admin cannot override through UI or a replayed server action 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 303
+
+      536 |       ['next-action', 'content-type', 'accept', 'rsc', 'next-router-state-tree', 'next-url', 'origin'].includes(key.toLowerCase())));
+      537 |     const response = await page.request.post(captured.url, { headers, data: captured.body, maxRedirects: 0 });
+    > 538 |     expect(response.status()).toBe(403);
+          |                               ^
+      539 |   }
+      540 |   await login(page, 'reviewer1');
+      541 |   await page.goto('/results');
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:538:31
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-G8-4-staff--b5e55-or-a-replayed-server-action/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-G8-4-staff--b5e55-or-a-replayed-server-action/error-context.md
+
+  4) test/e2e/tc.spec.js:717:1 › TC-G9-5 report date is Asia/Bangkok and previous day can be selected 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('report-date')
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByTestId('report-date') with timeout 5000ms
+      - waiting for getByTestId('report-date')
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      722 |   const expectedYesterday = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Bangkok' }).format(new Date(Date.now() - 86_400_000));
+      723 |   const date = page.getByTestId('report-date');
+    > 724 |   await expect(date).toHaveCount(1);
+          |                      ^
+      725 |   await expect(date).toHaveText(expectedToday);
+      726 |   await date.fill(expectedYesterday);
+      727 |   await page.getByTestId('report-load-date').click();
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:724:22
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-G9-5-report-91c1f-revious-day-can-be-selected/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-G9-5-report-91c1f-revious-day-can-be-selected/error-context.md
+
+  5) test/e2e/tc.spec.js:731:1 › TC-AUTH-1 all four roles sign in and a wrong password does not create a session 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('login-error')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('login-error') with timeout 5000ms
+      - waiting for getByTestId('login-error')
+
+
+      743 |   await page.getByTestId('login-password').fill('wrong-pass');
+      744 |   await page.getByTestId('login-submit').click();
+    > 745 |   await expect(page.getByTestId('login-error')).toBeVisible();
+          |                                                 ^
+      746 |   expect((await page.context().cookies()).some((cookie) => cookie.name === 'sitegate_session')).toBeFalsy();
+      747 | });
+      748 |
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:745:49
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-AUTH-1-all--01c1a-d-does-not-create-a-session/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-AUTH-1-all--01c1a-d-does-not-create-a-session/error-context.md
+
+  6) test/e2e/tc.spec.js:781:1 › TC-SYS-1 health and build stamp match the mock deployment ─────────
+
+    Error: expect(received).toMatch(expected)
+
+    Expected pattern: /^[0-9a-f]{7,12}$/i
+    Received string:  "unknown"
+
+      790 |   await expect(stamp).toHaveAttribute('data-student-tag', 'hw-9a-3j9y6x');
+      791 |   await expect(stamp).toHaveAttribute('data-ai-mode', 'mock');
+    > 792 |   expect(await stamp.getAttribute('data-commit')).toMatch(/^[0-9a-f]{7,12}$/i);
+          |                                                   ^
+      793 |   expect(await stamp.getAttribute('data-utc')).toMatch(/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/);
+      794 | });
+      795 |
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:792:51
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-SYS-1-healt-d8e48-p-match-the-mock-deployment/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-SYS-1-healt-d8e48-p-match-the-mock-deployment/error-context.md
+
+  7) test/e2e/tc.spec.js:830:1 › TC-SYS-4 a normal batch reaches both upstreams and telemetry exposes both rows 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('upstream-row')
+    Expected: 2
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByTestId('upstream-row') with timeout 5000ms
+      - waiting for getByTestId('upstream-row')
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      840 |   await page.goto('/telemetry');
+      841 |   const upstreamRows = page.getByTestId('upstream-row');
+    > 842 |   await expect(upstreamRows).toHaveCount(2);
+          |                              ^
+      843 |   await expect(upstreamRows.nth(0)).toHaveAttribute('data-count', /[1-9]\d*/);
+      844 |   await expect(upstreamRows.nth(1)).toHaveAttribute('data-count', /[1-9]\d*/);
+      845 | });
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:842:30
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-SYS-4-a-nor-c6155-telemetry-exposes-both-rows/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-SYS-4-a-nor-c6155-telemetry-exposes-both-rows/error-context.md
+
+  8) test/e2e/tc.spec.js:847:1 › TC-SYS-5 failover evidence exists for both mock upstreams ─────────
+
+    Error: TC-SYS-5 cannot verify 20 final non-ERROR rows: failover artifact is absent in mock mode, and stopping/restarting containers is outside this run.
+
+      855 |     ['upstream stop action', 'not run because the running stack must remain intact'],
+      856 |   ]);
+    > 857 |   if (!found) throw new Error('TC-SYS-5 cannot verify 20 final non-ERROR rows: failover artifact is absent in mock mode, and stopping/restarting containers is outside this run.');
+          |                     ^
+      858 |   const result = JSON.parse(fs.readFileSync(found, 'utf8'));
+      859 |   expect(result.finalNonError).toBe(20);
+      860 | });
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:857:21
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-SYS-5-failo-4c63a-sts-for-both-mock-upstreams/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-SYS-5-failo-4c63a-sts-for-both-mock-upstreams/error-context.md
+
+  9) test/e2e/tc.spec.js:862:1 › TC-MODEL-1 training artifacts meet the dataset, epoch, time and F1 requirements 
+
+    Error: TC-MODEL-1 required training artifacts are absent: results/train/data.yaml, results/train/train-config.json, results/train/best.pt, results/train/baseline.pt, results/train/COMPARE.md, ../../../../root/hw/results/train/data.yaml, ../../../../root/hw/results/train/train-config.json, ../../../../root/hw/results/train/best.pt, ../../../../root/hw/results/train/baseline.pt, ../../../../root/hw/results/train/COMPARE.md
+
+      869 |     ['missing', missing.map((file) => path.relative(APP_ROOT, file)).join(', ') || 'none'],
+      870 |   ]);
+    > 871 |   if (missing.length) throw new Error(`TC-MODEL-1 required training artifacts are absent: ${missing.map((file) => path.relative(APP_ROOT, file)).join(', ')}`);
+          |                             ^
+      872 |   const configPath = required.find((file) => file.endsWith('train-config.json'));
+      873 |   const config = JSON.parse(fs.readFileSync(configPath, 'utf8'));
+      874 |   expect(Number(config.epochs ?? config.train?.epochs)).toBeGreaterThanOrEqual(10);
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:871:29
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-MODEL-1-tra-5437c-ch-time-and-F1-requirements/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-MODEL-1-tra-5437c-ch-time-and-F1-requirements/error-context.md
+
+  10) test/e2e/tc.spec.js:878:1 › TC-SLO-1 serving reports meet p95 and error-rate limits at c1, c2 and c3 
+
+    Error: TC-SLO-1 requires a real GPU serving benchmark for c1/c2/c3; current mode=mock, artifact=missing.
+
+      886 |     ['required levels', 'c1, c2, c3'],
+      887 |   ]);
+    > 888 |   if (mode !== 'gpu' || !present) throw new Error(`TC-SLO-1 requires a real GPU serving benchmark for c1/c2/c3; current mode=${mode}, artifact=${present ? 'present' : 'missing'}.`);
+          |                                         ^
+      889 |   const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+      890 |   for (const level of ['c1', 'c2', 'c3']) {
+      891 |     expect(report[level].p95_latency_ms).toBeLessThanOrEqual(500);
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:888:41
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-SLO-1-servi-588cb-rate-limits-at-c1-c2-and-c3/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-SLO-1-servi-588cb-rate-limits-at-c1-c2-and-c3/error-context.md
+
+  11) test/e2e/tc.spec.js:896:1 › TC-SEC-1 repository scan and test API deny requests without a key 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      916 |   expect(noKey.status()).toBe(403);
+      917 |   expect(rootEnvExists || containsEnvFile).toBeFalsy();
+    > 918 |   expect(usesKeyReference).toBeTruthy();
+          |                            ^
+      919 |   expect(trackedFiles, 'git ls-files could not enumerate the repository for the required all-file scan').not.toBeNull();
+      920 | });
+      921 |
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:918:28
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-SEC-1-repos-e7afd-deny-requests-without-a-key/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-SEC-1-repos-e7afd-deny-requests-without-a-key/error-context.md
+
+  12) test/e2e/tc.spec.js:922:1 › TC-BUG-1 BUG_MODE 0 and 1 boundary-run evidence is recorded ──────
+
+    Error: TC-BUG-1 requires separate BUG_MODE=0 and BUG_MODE=1 suite results; no BUG-HUNT.md exists and changing the running container mode is outside this run.
+
+      927 |     ['BUG_MODE=1 suite result', 'missing'], ['BUG-HUNT.md', fs.existsSync(bughunt) ? bughunt : 'missing'],
+      928 |   ]);
+    > 929 |   if (!fs.existsSync(bughunt)) throw new Error('TC-BUG-1 requires separate BUG_MODE=0 and BUG_MODE=1 suite results; no BUG-HUNT.md exists and changing the running container mode is outside this run.');
+          |                                      ^
+      930 |   const report = fs.readFileSync(bughunt, 'utf8');
+      931 |   expect(report).toMatch(/BUG_MODE=0/);
+      932 |   expect(report).toMatch(/BUG_MODE=1/);
+        at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:929:38
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-BUG-1-BUG-M-770a0-ry-run-evidence-is-recorded/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-BUG-1-BUG-M-770a0-ry-run-evidence-is-recorded/error-context.md
+
+  12 failed
+    test/e2e/tc.spec.js:430:1 › TC-G6-4 Retry-After is 60, 120 and 180 at P plus n 208, 209 and 217 
+    test/e2e/tc.spec.js:443:1 › TC-G6-5 urgent five is accepted while normal pending remains 200 ───
+    test/e2e/tc.spec.js:509:1 › TC-G8-4 staff and admin cannot override through UI or a replayed server action 
+    test/e2e/tc.spec.js:717:1 › TC-G9-5 report date is Asia/Bangkok and previous day can be selected 
+    test/e2e/tc.spec.js:731:1 › TC-AUTH-1 all four roles sign in and a wrong password does not create a session 
+    test/e2e/tc.spec.js:781:1 › TC-SYS-1 health and build stamp match the mock deployment ──────────
+    test/e2e/tc.spec.js:830:1 › TC-SYS-4 a normal batch reaches both upstreams and telemetry exposes both rows 
+    test/e2e/tc.spec.js:847:1 › TC-SYS-5 failover evidence exists for both mock upstreams ──────────
+    test/e2e/tc.spec.js:862:1 › TC-MODEL-1 training artifacts meet the dataset, epoch, time and F1 requirements 
+    test/e2e/tc.spec.js:878:1 › TC-SLO-1 serving reports meet p95 and error-rate limits at c1, c2 and c3 
+    test/e2e/tc.spec.js:896:1 › TC-SEC-1 repository scan and test API deny requests without a key ──
+    test/e2e/tc.spec.js:922:1 › TC-BUG-1 BUG_MODE 0 and 1 boundary-run evidence is recorded ────────
+  62 passed (9.4m)

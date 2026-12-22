@@ -1,0 +1,8 @@
+
+Running 3 tests using 1 worker
+
+  ✓  1 test/e2e/tc.spec.js:474:3 › TC-G7-1 G7 precedence gives ALERT for p5_nh0_nm1_nv3.jpg (7.8s)
+  ✓  2 test/e2e/tc.spec.js:474:3 › TC-G7-2 G7 precedence gives WARN for p5_nh0_nm1_nv1.jpg (7.7s)
+  ✓  3 test/e2e/tc.spec.js:474:3 › TC-G7-3 G7 precedence gives INVALID for p0_nh0_nm0_nv1.jpg (7.5s)
+
+  3 passed (24.6s)

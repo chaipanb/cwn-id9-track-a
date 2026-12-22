@@ -1,0 +1,3 @@
+สำรวจครบทั้ง 4 charters และบันทึกผลใน [EXPLORATION.md](/workspace/plans/hw9a-sitegate/app/test/EXPLORATION.md) พร้อมปรับช่อง “ผลที่พบ” ใน [CHARTERS.md](/workspace/plans/hw9a-sitegate/app/test/CHARTERS.md) ให้ชี้ไปยังแต่ละส่วนแล้ว
+
+เพิ่ม `commands.txt` และภาพหลักฐาน 1–3 ภาพต่อ charter ไว้ใน `test/evidence/exploration/CH-1` ถึง `CH-4` ผลหลักที่พบคือสถานะตัวอย่างใน Charter 1 ตรงตามกติกา, ชุดด่วน 5 ภาพรับและ 6 ภาพถูกปฏิเสธ, การแก้ผลและรายงานแสดงผลตามที่สำรวจ และส่ง 20 ภาพแล้วได้ `ERROR` 0 ผ่าน upstream สองตัวอย่างละ 10 รายการ ยังไม่ได้จำลองให้ upstream ล้ม จึงยังยืนยัน failover ไม่ได้

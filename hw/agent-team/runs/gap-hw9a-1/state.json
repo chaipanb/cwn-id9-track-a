@@ -1,0 +1,113 @@
+{
+ "run_id": "gap-hw9a-1",
+ "mode": "run",
+ "goal": "เติมส่วน GPU ที่ขาดของ SiteGate",
+ "created": "2026-12-21T13:59:29+07:00",
+ "done": true,
+ "options": {
+  "per_account": 3,
+  "max_total": 8,
+  "timeout": 900,
+  "threshold": 80,
+  "gate_timeout": 1800,
+  "worker_budget": {},
+  "simulate_limit": []
+ },
+ "nodes": {
+  "G1": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "G1",
+    "depends_on": [],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/hw9a-sitegate/app",
+    "timeout": 1800,
+    "account": "cyolo",
+    "prompt": "You are filling GAPS in an exam project before a single, budget-capped GPU rental (2 GPUs, one continuous session, ~$0.33/h, must finish fast). Read the exam spec in /workspace/hw9a/spec/README.md (sections: ระยะ M, ระยะ C, ระบบหลักฐาน steps 1-7 incl. phases table around 'ขั้นที่ 3'/'phase', รูปแบบของไฟล์ผล / schema of predictions.jsonl and loadgen_raw.jsonl, การวัด Serving, Live Training Dashboard 'ขั้นที่ 4') and the problem file /workspace/hw9a/spec/07_sitegate.md, and our design /workspace/hw9a/docs/DESIGN.md. Existing code in /workspace/plans/hw9a-sitegate/app/ai (read it first and keep its contracts: file paths, ports, env names, results dirs). Machine tag hw-9a-3j9y6x, nonce 3j9y6xnf60ie, SEED 1136990768, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')). Never put real secrets in files; tokens come from env vars. Do not modify recorder.py (it is supplied separately, sha 954d3c36115e00a9f0d90f5f1024283e3d6addc6126e3ac0ead50517545d4f3a). Keep code runnable on Ubuntu + CUDA image (pytorch/pytorch or vllm/vllm-openai). Syntax-check what you write (python -m py_compile, bash -n). Reply with a short list of files written and how to run them.\n\nTASK: Write ai/serving/server.py: the FastAPI app that ai/serving/cluster.sh launches with `uvicorn server:app --port P` (read cluster.sh for env vars: model path, mode c1/c2/c3/baseline, GPU index by port 81xx=GPU0, 82xx=GPU1). Implement YOLO11s inference with micro-batching (collect requests up to max batch / max wait ms, run one batched predict), endpoint contract exactly as DESIGN.md (POST /predict, GET /health) and as the web dispatcher and ai/bench/loadgen.py call it, returning raw boxes + computed answer (use ai/train/common.py helpers answer_from_raw/raw_boxes). Also write ai/eval/eval_hidden.py: runs baseline.pt then best.pt over hidden_eval/ through NGINX (port 8080, Bearer key from the generated api_key.env) in ORDER, writing results/quality/baseline_predictions.jsonl and predictions.jsonl per README schema, keeping request_id/x_upstream from NGINX response headers, plus results/train/val_predictions.jsonl for the validation set (M3).",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [],
+   "planned": "cyolo1",
+   "started": "2026-12-21T13:59:39+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6-luna",
+   "effort": "high",
+   "value": "เขียนไฟล์แล้ว:\n\n- [server.py](/workspace/plans/hw9a-sitegate/app/ai/serving/server.py) — FastAPI `/predict` และ `/health`, รองรับ JSON/multipart และทำ micro-batching ตาม env ที่ `cluster.sh` กำหนด\n- [eval_hidden.py](/workspace/plans/hw9a-sitegate/app/ai/eval/eval_hidden.py) — รัน M3 validation ผ่าน evaluator เดิม แล้ววัด baseline กับ trained ผ่าน NGINX ตาม `ORDER`; เก็บผลไว้ใน `results/quality/`\n\nรันด้วย `python3 ai/eval/eval_hidden.py` (ข้าม M3 ได้ด้วย `--skip-validation`) ตรวจ syntax แล้วด้วย `python -m py_compile` และ `bash -n ai/serving/cluster.sh`",
+   "error": "",
+   "out": "/workspace/.agent-team/gap-hw9a-1/out/G1.md",
+   "ended": "2026-12-21T14:03:44+07:00",
+   "duration_s": 245.5,
+   "review": null
+  },
+  "G2": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "G2",
+    "depends_on": [
+     "G1"
+    ],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/hw9a-sitegate/app",
+    "timeout": 1800,
+    "account": "cyolo",
+    "prompt": "You are filling GAPS in an exam project before a single, budget-capped GPU rental (2 GPUs, one continuous session, ~$0.33/h, must finish fast). Read the exam spec in /workspace/hw9a/spec/README.md (sections: ระยะ M, ระยะ C, ระบบหลักฐาน steps 1-7 incl. phases table around 'ขั้นที่ 3'/'phase', รูปแบบของไฟล์ผล / schema of predictions.jsonl and loadgen_raw.jsonl, การวัด Serving, Live Training Dashboard 'ขั้นที่ 4') and the problem file /workspace/hw9a/spec/07_sitegate.md, and our design /workspace/hw9a/docs/DESIGN.md. Existing code in /workspace/plans/hw9a-sitegate/app/ai (read it first and keep its contracts: file paths, ports, env names, results dirs). Machine tag hw-9a-3j9y6x, nonce 3j9y6xnf60ie, SEED 1136990768, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')). Never put real secrets in files; tokens come from env vars. Do not modify recorder.py (it is supplied separately, sha 954d3c36115e00a9f0d90f5f1024283e3d6addc6126e3ac0ead50517545d4f3a). Keep code runnable on Ubuntu + CUDA image (pytorch/pytorch or vllm/vllm-openai). Syntax-check what you write (python -m py_compile, bash -n). Reply with a short list of files written and how to run them.\n\nTASK: Write ai/run_gpu.sh: the single orchestrator run on the rented machine, phase by phase exactly per README phases table (setup -> train -> eval -> serving/bench c1,c2,c3 + failover -> teardown), writing the phase markers the recorder/heartbeat expects (read README ระบบหลักฐาน for how phases are signalled to recorder.py), installing deps, preparing data (ai/train/prepare_data.py, Roboflow key from env ROBOFLOW_API_KEY), training (ai/train/train.py), eval (G1's eval_hidden.py), serving via ai/serving/cluster.sh, loadgen via ai/bench/loadgen.py, failover test, then making timelapse MP4s with ffmpeg from ~/evidence/evidence/live/timelapse/frames. Idempotent per phase (skip if outputs exist), stops on error, prints a cost-saving summary. Also write app/dashboard/ (in the app root: /workspace/plans/hw9a-sitegate/app/dashboard): a tiny local web page + python server (stdlib or FastAPI) for the 1280x720 4-panel Live Training Dashboard (Vast instances page screenshot/iframe panel, nvidia-smi panel, train loss chart from train-log.csv, eval progress panel) fed over an SSH tunnel from the rented machine, and dashboard/capture.py (Playwright python) that screenshots it every 20 s to JPEG <=150KB named train_0001.jpg/eval_0001.jpg and scp's each frame to the rented machine ~/evidence/evidence/live/timelapse/frames/ immediately. Host side runs on Windows Git Bash/python; take ssh host/port as args.",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "G1"
+   ],
+   "planned": "cyolo1",
+   "started": "2026-12-21T14:03:45+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6-luna",
+   "effort": "high",
+   "value": "เขียนไฟล์แล้ว:\n\n- [run_gpu.sh](/workspace/plans/hw9a-sitegate/app/ai/run_gpu.sh) — ตั้ง phase ลง `~/hw/PHASE` และรัน setup, train, eval, serving, benchmark, failover และ teardown ตามลำดับ\n- [failover_test.py](/workspace/plans/hw9a-sitegate/app/ai/bench/failover_test.py) — สร้างข้อมูลทดสอบ failover 90 วินาทีและอัปเดต summary\n- [server.py](/workspace/plans/hw9a-sitegate/app/dashboard/server.py), [capture.py](/workspace/plans/hw9a-sitegate/app/dashboard/capture.py), [requirements.txt](/workspace/plans/hw9a-sitegate/app/dashboard/requirements.txt) — dashboard และตัวจับภาพ JPEG พร้อมส่งแต่ละเฟรมผ่าน SCP\n\nบนเครื่องเช่า เปิด recorder ก่อน แล้วรัน:\n\n```bash\nexport ROBOFLOW_API_KEY=...\nai/run_gpu.sh\n```\n\nสำหรับ C1 ให้ตั้ง `C1_COMMAND` เป็นคำสั่งเชื่อมเว็บและส่ง 10 รายการแรกผ่านระบบก่อนรัน orchestrator; หากไม่ตั้ง สคริปต์จะแจ้งว่า cluster พร้อม แต่จะไม่ส่งรายการผ่านเว็บแทน\n\nบนเครื่อง Windows ให้ติดตั้ง dashboard dependencies (`python -m pip install -r dashboard/requirements.txt` และ `python -m playwright install chromium`), จากนั้นเปิด server โดยส่ง `--ssh-host`, `--ssh-port` และ `--vast-image` ที่เป็นภาพ Instances ซึ่งเบลอข้อมูลอ่อนไหวแล้ว ตัวจับภาพรับ SSH ปลายทางด้วย `--ssh-host`/`--ssh-port`; รันแยกสำหรับ `--phase train` และ `--phase eval`.\n\nตรวจ syntax ผ่านแล้ว: `python3 -m py_compile` และ `bash -n`. ความคืบหน้าบันทึกไว้ที่ `/workspace/.agent-team/gap-hw9a-1/msgs/G2__progress.md`.",
+   "error": "",
+   "out": "/workspace/.agent-team/gap-hw9a-1/out/G2.md",
+   "ended": "2026-12-21T14:07:58+07:00",
+   "duration_s": 253.1,
+   "review": null
+  }
+ },
+ "accounts": {
+  "cyolo1": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 9.1s",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "cyolo1",
+    "source": "sessions rollout",
+    "as_of": "2026-12-21T09:02:31+07:00",
+    "primary": {
+     "used_percent": 0.0,
+     "window_minutes": 43200,
+     "resets": "2027-01-20 09:02"
+    },
+    "week_pct": 0,
+    "plan": "free"
+   }
+  }
+ },
+ "running": [],
+ "switches": [],
+ "lead_history": [],
+ "events": [],
+ "leader": {},
+ "final": null,
+ "pool": [
+  "cyolo1"
+ ]
+}

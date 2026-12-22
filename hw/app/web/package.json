@@ -1,0 +1,23 @@
+{
+  "name": "sitegate-web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3430",
+    "build": "next build",
+    "start": "next start -p 3430",
+    "test:unit": "node --experimental-strip-types --import ./tests/ts-resolve.mjs --test tests/rules.test.ts"
+  },
+  "dependencies": {
+    "next": "^15.5.9",
+    "pg": "^8.16.3",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.18.0",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19.1.13",
+    "typescript": "^6.0.0"
+  }
+}

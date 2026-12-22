@@ -1,0 +1,92 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-sitegate}
+      POSTGRES_USER: ${POSTGRES_USER:-sitegate}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sitegate-local}
+      TZ: Asia/Bangkok
+    volumes:
+      - sitegate-postgres-data:/var/lib/postgresql/data
+      - ./web/db/schema.sql:/docker-entrypoint-initdb.d/001-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+    restart: unless-stopped
+
+  mock-ai-0:
+    build:
+      context: ./mock-ai
+    environment:
+      MOCK_PORT: "8101"
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+    expose:
+      - "8101"
+    restart: unless-stopped
+
+  mock-ai-1:
+    build:
+      context: ./mock-ai
+    environment:
+      MOCK_PORT: "8201"
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+    expose:
+      - "8201"
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:1.27-alpine
+    depends_on:
+      - mock-ai-0
+      - mock-ai-1
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./logs:/var/log/nginx
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./web
+    environment:
+      NODE_ENV: production
+      PORT: "3430"
+      HOSTNAME: 0.0.0.0
+      DATABASE_URL: postgresql://${POSTGRES_USER:-sitegate}:${POSTGRES_PASSWORD:-sitegate-local}@db:5432/${POSTGRES_DB:-sitegate}
+      AI_MODE: ${AI_MODE:-mock}
+      AI_BASE_URL: ${AI_BASE_URL:-http://nginx:8080}
+      AI_API_KEY: ${AI_API_KEY:-hw-test-key}
+      ENABLE_TEST_API: ${ENABLE_TEST_API:-1}
+      TEST_KEY: ${TEST_KEY:-hw-test-key}
+      BUG_MODE: ${BUG_MODE:-0}
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+      STUDENT_TAG: ${STUDENT_TAG:-hw-9a-3j9y6x}
+      BUILD_COMMIT: ${BUILD_COMMIT:-}
+      VAST_INSTANCE_ID: ${VAST_INSTANCE_ID:-}
+      SEED_PASSWORD: ${SEED_PASSWORD:-Hw-test-pass}
+      TZ: Asia/Bangkok
+    depends_on:
+      db:
+        condition: service_healthy
+      nginx:
+        condition: service_started
+    ports:
+      - "3430:3430"
+    volumes:
+      - uploads:/app/uploads
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3430/api/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    restart: unless-stopped
+
+volumes:
+  sitegate-postgres-data:
+    name: app-sitegate-postgres-data
+  uploads:

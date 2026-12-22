@@ -1,0 +1,78 @@
+{
+ "run_id": "smoke-a-1",
+ "mode": "run",
+ "goal": "CPU smoke test ของ pipeline GPU SiteGate ก่อนเช่าเครื่องจริง",
+ "created": "2026-12-21T14:11:17+07:00",
+ "done": true,
+ "options": {
+  "per_account": 3,
+  "max_total": 8,
+  "timeout": 900,
+  "threshold": 80,
+  "gate_timeout": 1800,
+  "worker_budget": {},
+  "simulate_limit": []
+ },
+ "nodes": {
+  "S1": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "S1",
+    "depends_on": [],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/hw9a-sitegate/app",
+    "timeout": 3000,
+    "account": "cyolo",
+    "prompt": "Goal: make ai/run_gpu.sh of this SiteGate project work FIRST TIME on a paid rented 2-GPU machine, by doing a full CPU smoke rehearsal here (no GPU in this container). Read ai/run_gpu.sh, ai/train/*.py, ai/eval/eval_hidden.py, ai/serving/server.py + cluster.sh, ai/bench/loadgen.py + failover_test.py, and README /workspace/hw9a/spec/README.md sections ระบบหลักฐาน ขั้นที่ 3 (phases + files), schema of predictions.jsonl / loadgen_raw.jsonl, การวัด Serving. Run the whole pipeline end to end with a scratch HW_DIR=/tmp/smoke_hw and tiny settings (e.g. env SMOKE=1 support you add: few train images, 2 epochs ok for smoke only, imgsz 320, CPU device, short load durations, 1 server per GPU group simulated on CPU, hidden_eval = 10 images copied from /workspace/hw9a/ref or any local images; ROBOFLOW_API_KEY is NOT available here, so for smoke let prepare_data accept a local tiny dataset dir via env SMOKE_DATA_DIR and build one from the reference lab dataset if present under /workspace/hw9a/ref, else synthesize a few YOLO-format images). Fix every bug you find in the real code paths WITHOUT weakening real-run defaults (real run: TRAIN_MAX_MIN 20, MIN_EPOCHS 10, GPU, both GPUs, README durations). Specifically ensure: phase file written before each phase; results written live under ~/hw/results; NGINX access_log/error_log written to results/serving with log_format hw ending tag hw-9a-3j9y6x; request_id/x_upstream from NGINX headers saved; every predictions file has one line per manifest id; GPU checks are skipped only when SMOKE=1. Add a --check mode to run_gpu.sh that only validates prerequisites (nvidia-smi 2 GPUs, recorder running, hidden_eval present with manifest.csv, ROBOFLOW_API_KEY set, disk >= 40GB) and exits. Do not touch web/ or test/. Report: what ran, bugs fixed, remaining risks for the real run, exact command sequence for the real run.",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [],
+   "planned": "cyolo1",
+   "started": "2026-12-21T14:11:25+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6-luna",
+   "effort": "high",
+   "value": "## Smoke rehearsal passed\n\n`ai/run_gpu.sh` completed end to end in 47 seconds with `SMOKE=1`, two smoke epochs, 320px images, and CPU inference. It generated a tiny local dataset and 10 synthetic hidden-eval images, then ran setup, training, validation, hidden evaluation, serving, c1/c2/c3 load sweeps, failover, and teardown.\n\nThe final artifact check confirmed:\n\n- Both hidden prediction files contain **10 unique IDs**, matching the manifest.\n- Every prediction and loadgen request ID/upstream pair matched the NGINX access log.\n- All **5,696** NGINX access lines ended with `hw-9a-3j9y6x`.\n- `loadgen_raw.jsonl` contains c1, c2, c3, and failover records.\n- Shell syntax, Python compilation, and smoke output assertions passed.\n\n## Changes made\n\n- Added smoke-only local data generation and CPU training/inference stubs; production training defaults remain unchanged.\n- Added runtime generation of the missing c1/c2/c3 NGINX configs, with results-directory access/error logs and request headers.\n- Fixed the launcher to start each serving layout before measuring it, invoke `loadgen.py` through Python, and check for two GPUs on real runs.\n- Fixed cluster lifecycle issues around daemonized NGINX and process lookup.\n\nChanges are in [run_gpu.sh](/workspace/plans/hw9a-sitegate/app/ai/run_gpu.sh), [cluster.sh](/workspace/plans/hw9a-sitegate/app/ai/serving/cluster.sh), [server.py](/workspace/plans/hw9a-sitegate/app/ai/serving/server.py), [loadgen.py](/workspace/plans/hw9a-sitegate/app/ai/bench/loadgen.py), [failover_test.py](/workspace/plans/hw9a-sitegate/app/ai/bench/failover_test.py), and the training/evaluation files under `ai/train/` and `ai/eval/`. No files under `web/` or `test/` were changed.\n\n## Real-run command sequence\n\nPlace the T0 `hidden_eval/` folder, including `manifest.csv`, at `~/hw/data/hidden_eval` first. Start the recorder on the rented machine, then run the check and launcher:\n\n```bash\nexport NONCE=3j9y6xnf60ie\nexport STUDENT_TAG=hw-9a-3j9y6x\nexport ROBOFLOW_API_KEY='...'\n\nmkdir -p ~/hw/results\nprintf 'setup\\n' > ~/hw/PHASE\n\nnohup python3 ~/evidence/recorder.py \\\n  --nonce \"$NONCE\" \\\n  --examinee <assigned-examinee-id> \\\n  --repo ~/evidence \\\n  --watch ~/hw/results \\\n  --phase-file ~/hw/PHASE \\\n  > ~/recorder.log 2>&1 &\n\ncd ~/hw/app\n./ai/run_gpu.sh --check\nTRAIN_MAX_MIN=20 MIN_EPOCHS=10 EPOCHS=60 IMGSZ=640 BATCH=32 WORKERS=8 CACHE=ram ./ai/run_gpu.sh\n```\n\n## Remaining risks\n\nThis rehearsal exercised the CPU smoke backend, so it does not establish CUDA/Ultralytics compatibility, real training duration, or paid-machine capacity. The launcher also needs a prepared `C1_COMMAND` to submit the first ten items through the web integration; without it, the launcher starts serving and records that C1 was left ready, but does not perform the web submission.",
+   "error": "",
+   "out": "/workspace/.agent-team/smoke-a-1/out/S1.md",
+   "ended": "2026-12-21T14:28:47+07:00",
+   "duration_s": 1042.3,
+   "review": null
+  }
+ },
+ "accounts": {
+  "cyolo1": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 7.9s",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "cyolo1",
+    "source": "sessions rollout",
+    "as_of": "2026-12-21T09:02:31+07:00",
+    "primary": {
+     "used_percent": 0.0,
+     "window_minutes": 43200,
+     "resets": "2027-01-20 09:02"
+    },
+    "week_pct": 0,
+    "plan": "free"
+   }
+  }
+ },
+ "running": [],
+ "switches": [],
+ "lead_history": [],
+ "events": [],
+ "leader": {},
+ "final": null,
+ "pool": [
+  "cyolo1"
+ ]
+}

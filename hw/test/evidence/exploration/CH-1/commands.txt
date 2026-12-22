@@ -1,0 +1,15 @@
+# Charter 1 — กติกาสถานะจากภาพ
+# Session: playwright-cli -s=sitegate-exp (Chromium sandbox disabled via /tmp config)
+# ข้อมูลรับรองและ X-Test-Key ปกปิดไว้; reset API ตอบ HTTP 200
+curl -sS -o /dev/null -w 'reset HTTP %{http_code}\n' -X POST -H 'X-Test-Key: [REDACTED]' http://127.0.0.1:3430/api/test/reset
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/login
+playwright-cli -s=sitegate-exp fill 'getByRole("textbox", { name: "ชื่อผู้ใช้" })' staff1
+playwright-cli -s=sitegate-exp fill 'getByRole("textbox", { name: "รหัสผ่าน" })' '[REDACTED]'
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "เข้าสู่ระบบ" })'
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ไฟล์ JPG หรือ PNG (สูงสุด 30 ไฟล์)" })'
+playwright-cli -s=sitegate-exp upload /tmp/sitegate-fixtures/p5_nh0_nm0_nv0.jpg /tmp/sitegate-fixtures/p5_nh1_nm0_nv0.jpg /tmp/sitegate-fixtures/p5_nh0_nm1_nv0.jpg /tmp/sitegate-fixtures/p5_nh0_nm2_nv0.jpg /tmp/sitegate-fixtures/p4_nh0_nm0_nv2.jpg /tmp/sitegate-fixtures/p4_nh0_nm0_nv3.jpg /tmp/sitegate-fixtures/p16_nh1_nm0_nv0.jpg /tmp/sitegate-fixtures/p5_nh0_nm1_nv3.jpg /tmp/sitegate-fixtures/p5_nh0_nm1_nv1.jpg /tmp/sitegate-fixtures/gate.jpg /tmp/sitegate-fixtures/p6_nh0_nm1_nv3_a.jpg
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ส่งตรวจ" })'
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/results
+playwright-cli -s=sitegate-exp snapshot
+# Observed: ทั้งหมด 11, OK 2, WARN 4, ALERT 4, INVALID 1, ERROR 0; sampled edge/priority/mock rows matched expected.
+playwright-cli -s=sitegate-exp screenshot --filename test/evidence/exploration/CH-1/01-results.png

@@ -1,0 +1,25 @@
+# Charter 4 — การตอบสนองของระบบจำลองและความพร้อมใช้
+# Session: playwright-cli -s=sitegate-exp; reset API ตอบ HTTP 200; ปกปิด X-Test-Key และข้อมูลรับรอง
+curl -sS -o /dev/null -w 'health HTTP %{http_code}\n' http://127.0.0.1:3430/api/health
+# Output: health HTTP 200
+curl -sS -o /dev/null -w 'test reset without key HTTP %{http_code}\n' -X POST http://127.0.0.1:3430/api/test/reset
+# Output: test reset without key HTTP 403
+curl -sS -o /dev/null -w 'reset HTTP %{http_code}\n' -X POST -H 'X-Test-Key: [REDACTED]' http://127.0.0.1:3430/api/test/reset
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/login
+# ล็อกอิน admin1
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/telemetry
+playwright-cli -s=sitegate-exp snapshot
+playwright-cli -s=sitegate-exp screenshot --filename test/evidence/exploration/CH-4/01-telemetry.png
+# ล็อกอิน staff1, ส่งไฟล์ p5_nh0_nm0_nv0_c4_01.jpg ถึง _20.jpg แล้วเปิดผล
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/submit
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ไฟล์ JPG หรือ PNG (สูงสุด 30 ไฟล์)" })'
+playwright-cli -s=sitegate-exp upload /tmp/sitegate-fixtures/p5_nh0_nm0_nv0_c4_01.jpg ... /tmp/sitegate-fixtures/p5_nh0_nm0_nv0_c4_20.jpg
+playwright-cli -s=sitegate-exp click 'getByRole("button", { name: "ส่งตรวจ" })'
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/results
+playwright-cli -s=sitegate-exp snapshot
+playwright-cli -s=sitegate-exp screenshot --filename test/evidence/exploration/CH-4/02-results.png
+# หลังรอ 3 วินาที: ทั้งหมด 20, รอผล 0, OK 20, ERROR 0; พบ upstream :8201 10 รายการ และ :8101 10 รายการ.
+# ล็อกอิน admin1, เปิด telemetry: งานค้าง 0, GPU 0/1 แสดง down หลังคำตอบล่าสุด ~30 วินาทีก่อน, สะสม 10/10.
+playwright-cli -s=sitegate-exp goto http://127.0.0.1:3430/telemetry
+playwright-cli -s=sitegate-exp snapshot
+playwright-cli -s=sitegate-exp screenshot --filename test/evidence/exploration/CH-4/03-telemetry-after.png

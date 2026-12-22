@@ -1,0 +1,29 @@
+{
+ "goal": "เติมส่วน GPU ที่ขาดของ SiteGate",
+ "defaults": {
+  "difficulty": 3,
+  "timeout": 1800
+ },
+ "nodes": [
+  {
+   "id": "G1",
+   "depends_on": [],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/hw9a-sitegate/app",
+   "timeout": 1800,
+   "account": "cyolo",
+   "prompt": "You are filling GAPS in an exam project before a single, budget-capped GPU rental (2 GPUs, one continuous session, ~$0.33/h, must finish fast). Read the exam spec in /workspace/hw9a/spec/README.md (sections: ระยะ M, ระยะ C, ระบบหลักฐาน steps 1-7 incl. phases table around 'ขั้นที่ 3'/'phase', รูปแบบของไฟล์ผล / schema of predictions.jsonl and loadgen_raw.jsonl, การวัด Serving, Live Training Dashboard 'ขั้นที่ 4') and the problem file /workspace/hw9a/spec/07_sitegate.md, and our design /workspace/hw9a/docs/DESIGN.md. Existing code in /workspace/plans/hw9a-sitegate/app/ai (read it first and keep its contracts: file paths, ports, env names, results dirs). Machine tag hw-9a-3j9y6x, nonce 3j9y6xnf60ie, SEED 1136990768, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')). Never put real secrets in files; tokens come from env vars. Do not modify recorder.py (it is supplied separately, sha 954d3c36115e00a9f0d90f5f1024283e3d6addc6126e3ac0ead50517545d4f3a). Keep code runnable on Ubuntu + CUDA image (pytorch/pytorch or vllm/vllm-openai). Syntax-check what you write (python -m py_compile, bash -n). Reply with a short list of files written and how to run them.\n\nTASK: Write ai/serving/server.py: the FastAPI app that ai/serving/cluster.sh launches with `uvicorn server:app --port P` (read cluster.sh for env vars: model path, mode c1/c2/c3/baseline, GPU index by port 81xx=GPU0, 82xx=GPU1). Implement YOLO11s inference with micro-batching (collect requests up to max batch / max wait ms, run one batched predict), endpoint contract exactly as DESIGN.md (POST /predict, GET /health) and as the web dispatcher and ai/bench/loadgen.py call it, returning raw boxes + computed answer (use ai/train/common.py helpers answer_from_raw/raw_boxes). Also write ai/eval/eval_hidden.py: runs baseline.pt then best.pt over hidden_eval/ through NGINX (port 8080, Bearer key from the generated api_key.env) in ORDER, writing results/quality/baseline_predictions.jsonl and predictions.jsonl per README schema, keeping request_id/x_upstream from NGINX response headers, plus results/train/val_predictions.jsonl for the validation set (M3)."
+  },
+  {
+   "id": "G2",
+   "depends_on": [
+    "G1"
+   ],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/hw9a-sitegate/app",
+   "timeout": 1800,
+   "account": "cyolo",
+   "prompt": "You are filling GAPS in an exam project before a single, budget-capped GPU rental (2 GPUs, one continuous session, ~$0.33/h, must finish fast). Read the exam spec in /workspace/hw9a/spec/README.md (sections: ระยะ M, ระยะ C, ระบบหลักฐาน steps 1-7 incl. phases table around 'ขั้นที่ 3'/'phase', รูปแบบของไฟล์ผล / schema of predictions.jsonl and loadgen_raw.jsonl, การวัด Serving, Live Training Dashboard 'ขั้นที่ 4') and the problem file /workspace/hw9a/spec/07_sitegate.md, and our design /workspace/hw9a/docs/DESIGN.md. Existing code in /workspace/plans/hw9a-sitegate/app/ai (read it first and keep its contracts: file paths, ports, env names, results dirs). Machine tag hw-9a-3j9y6x, nonce 3j9y6xnf60ie, SEED 1136990768, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')). Never put real secrets in files; tokens come from env vars. Do not modify recorder.py (it is supplied separately, sha 954d3c36115e00a9f0d90f5f1024283e3d6addc6126e3ac0ead50517545d4f3a). Keep code runnable on Ubuntu + CUDA image (pytorch/pytorch or vllm/vllm-openai). Syntax-check what you write (python -m py_compile, bash -n). Reply with a short list of files written and how to run them.\n\nTASK: Write ai/run_gpu.sh: the single orchestrator run on the rented machine, phase by phase exactly per README phases table (setup -> train -> eval -> serving/bench c1,c2,c3 + failover -> teardown), writing the phase markers the recorder/heartbeat expects (read README ระบบหลักฐาน for how phases are signalled to recorder.py), installing deps, preparing data (ai/train/prepare_data.py, Roboflow key from env ROBOFLOW_API_KEY), training (ai/train/train.py), eval (G1's eval_hidden.py), serving via ai/serving/cluster.sh, loadgen via ai/bench/loadgen.py, failover test, then making timelapse MP4s with ffmpeg from ~/evidence/evidence/live/timelapse/frames. Idempotent per phase (skip if outputs exist), stops on error, prints a cost-saving summary. Also write app/dashboard/ (in the app root: /workspace/plans/hw9a-sitegate/app/dashboard): a tiny local web page + python server (stdlib or FastAPI) for the 1280x720 4-panel Live Training Dashboard (Vast instances page screenshot/iframe panel, nvidia-smi panel, train loss chart from train-log.csv, eval progress panel) fed over an SSH tunnel from the rented machine, and dashboard/capture.py (Playwright python) that screenshots it every 20 s to JPEG <=150KB named train_0001.jpg/eval_0001.jpg and scp's each frame to the rented machine ~/evidence/evidence/live/timelapse/frames/ immediately. Host side runs on Windows Git Bash/python; take ssh host/port as args."
+  }
+ ]
+}

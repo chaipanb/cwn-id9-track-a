@@ -1,0 +1,18 @@
+{
+ "goal": "CPU smoke test ของ pipeline GPU SiteGate ก่อนเช่าเครื่องจริง",
+ "defaults": {
+  "difficulty": 3,
+  "timeout": 3000
+ },
+ "nodes": [
+  {
+   "id": "S1",
+   "depends_on": [],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/hw9a-sitegate/app",
+   "timeout": 3000,
+   "account": "cyolo",
+   "prompt": "Goal: make ai/run_gpu.sh of this SiteGate project work FIRST TIME on a paid rented 2-GPU machine, by doing a full CPU smoke rehearsal here (no GPU in this container). Read ai/run_gpu.sh, ai/train/*.py, ai/eval/eval_hidden.py, ai/serving/server.py + cluster.sh, ai/bench/loadgen.py + failover_test.py, and README /workspace/hw9a/spec/README.md sections ระบบหลักฐาน ขั้นที่ 3 (phases + files), schema of predictions.jsonl / loadgen_raw.jsonl, การวัด Serving. Run the whole pipeline end to end with a scratch HW_DIR=/tmp/smoke_hw and tiny settings (e.g. env SMOKE=1 support you add: few train images, 2 epochs ok for smoke only, imgsz 320, CPU device, short load durations, 1 server per GPU group simulated on CPU, hidden_eval = 10 images copied from /workspace/hw9a/ref or any local images; ROBOFLOW_API_KEY is NOT available here, so for smoke let prepare_data accept a local tiny dataset dir via env SMOKE_DATA_DIR and build one from the reference lab dataset if present under /workspace/hw9a/ref, else synthesize a few YOLO-format images). Fix every bug you find in the real code paths WITHOUT weakening real-run defaults (real run: TRAIN_MAX_MIN 20, MIN_EPOCHS 10, GPU, both GPUs, README durations). Specifically ensure: phase file written before each phase; results written live under ~/hw/results; NGINX access_log/error_log written to results/serving with log_format hw ending tag hw-9a-3j9y6x; request_id/x_upstream from NGINX headers saved; every predictions file has one line per manifest id; GPU checks are skipped only when SMOKE=1. Add a --check mode to run_gpu.sh that only validates prerequisites (nvidia-smi 2 GPUs, recorder running, hidden_eval present with manifest.csv, ROBOFLOW_API_KEY set, disk >= 40GB) and exits. Do not touch web/ or test/. Report: what ran, bugs fixed, remaining risks for the real run, exact command sequence for the real run."
+  }
+ ]
+}

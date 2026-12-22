@@ -1,0 +1,3241 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/plans/hw9a-sitegate/app/web/node_modules/.bin/playwright",
+      "test",
+      "test/e2e/tc.spec.js",
+      "--workers=1",
+      "--reporter=list,json",
+      "--output=/workspace/plans/pwA-bug-out"
+    ],
+    "rootDir": "/workspace/plans/hw9a-sitegate/app",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/plans/pwA-bug-out",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/plans/hw9a-sitegate/app",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/plans/pwA-bug-out",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/plans/hw9a-sitegate/app",
+        "snapshotDir": "/workspace/plans/hw9a-sitegate/app",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {},
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "test/e2e/tc.spec.js",
+      "file": "test/e2e/tc.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-R1-1 p5_nh0_nm0_nv0.jpg => OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9748,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:48:18.139Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R1-1-p5-nh0-nm0-nv0-jpg-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-43376e803149afe8c9cf",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-2 p5_nh1_nm0_nv0.jpg => ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8986,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:48:28.103Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R1-2-p5-nh1-nm0-nv0-jpg-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-49e89c6cee8737fc615d",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-3 p5_nh2_nm0_nv0.jpg => ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7824,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:48:37.099Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R1-3-p5-nh2-nm0-nv0-jpg-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-88ca20635d6234ad3fd1",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-1 p5_nh0_nm0_nv0_r2.jpg => OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7924,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:48:44.927Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R2-1-p5-nh0-nm0-nv0-r2-jpg-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-e4002ad6436c59380e8b",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-2 p5_nh0_nm1_nv0.jpg => WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7610,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:48:52.859Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R2-2-p5-nh0-nm1-nv0-jpg-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-0939efa6ffc65c907f02",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-3 p5_nh0_nm2_nv0.jpg => ALERT",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 70651,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-testid=\"result-row\"][data-item=\"p5_nh0_nm2_nv0.jpg\"]').first()\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-testid=\"result-row\"][data-item=\"p5_nh0_nm2_nv0.jpg\"]').first() with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"result-row\"][data-item=\"p5_nh0_nm2_nv0.jpg\"]').first()\u001b[22m\n\u001b[2m    12 × locator resolved to <tr data-seq=\"\" data-unit=\"U1\" data-upstream=\"\" data-attempts=\"0\" data-request-id=\"\" data-urgent=\"false\" data-status=\"QUEUED\" data-original-status=\"\" data-testid=\"result-row\" data-item=\"p5_nh0_nm2_nv0.jpg\" data-id=\"7830076a-01da-4c85-814b-d1765fd76502\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"QUEUED\"\u001b[22m\n\u001b[2m    45 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-status=\"WARN\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"WARN\" data-item=\"p5_nh0_nm2_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"7830076a-01da-4c85-814b-d1765fd76502\" data-request-id=\"c51ad93b905047b3e4147f7a8fa46b91\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"WARN\"\u001b[22m\n\u001b[2m    - waiting for \"http://127.0.0.1:3430/results\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:3430/results\"\u001b[22m\n\u001b[2m    65 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-status=\"WARN\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"WARN\" data-item=\"p5_nh0_nm2_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"7830076a-01da-4c85-814b-d1765fd76502\" data-request-id=\"c51ad93b905047b3e4147f7a8fa46b91\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"WARN\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-testid=\"result-row\"][data-item=\"p5_nh0_nm2_nv0.jpg\"]').first()\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-testid=\"result-row\"][data-item=\"p5_nh0_nm2_nv0.jpg\"]').first() with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"result-row\"][data-item=\"p5_nh0_nm2_nv0.jpg\"]').first()\u001b[22m\n\u001b[2m    12 × locator resolved to <tr data-seq=\"\" data-unit=\"U1\" data-upstream=\"\" data-attempts=\"0\" data-request-id=\"\" data-urgent=\"false\" data-status=\"QUEUED\" data-original-status=\"\" data-testid=\"result-row\" data-item=\"p5_nh0_nm2_nv0.jpg\" data-id=\"7830076a-01da-4c85-814b-d1765fd76502\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"QUEUED\"\u001b[22m\n\u001b[2m    45 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-status=\"WARN\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"WARN\" data-item=\"p5_nh0_nm2_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"7830076a-01da-4c85-814b-d1765fd76502\" data-request-id=\"c51ad93b905047b3e4147f7a8fa46b91\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"WARN\"\u001b[22m\n\u001b[2m    - waiting for \"http://127.0.0.1:3430/results\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:3430/results\"\u001b[22m\n\u001b[2m    65 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-status=\"WARN\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"WARN\" data-item=\"p5_nh0_nm2_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"7830076a-01da-4c85-814b-d1765fd76502\" data-request-id=\"c51ad93b905047b3e4147f7a8fa46b91\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"WARN\"\u001b[22m\n\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:229:24",
+                    "location": {
+                      "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                      "column": 24,
+                      "line": 229
+                    },
+                    "snippet": "  227 |     await upload(page, [imageFile(filename)]);\n  228 |     const item = page.locator(`[data-testid=\"result-row\"][data-item=\"${filename}\"]`).first();\n> 229 |     await expect(item).toHaveAttribute('data-status', status, { timeout: 60_000 });\n      |                        ^\n  230 |     await expect(item).toHaveAttribute('data-unit', 'U1');\n  231 |     await expect(item).toHaveAttribute('data-urgent', 'false');\n  232 |   });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                        "column": 24,
+                        "line": 229
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-testid=\"result-row\"][data-item=\"p5_nh0_nm2_nv0.jpg\"]').first()\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-testid=\"result-row\"][data-item=\"p5_nh0_nm2_nv0.jpg\"]').first() with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"result-row\"][data-item=\"p5_nh0_nm2_nv0.jpg\"]').first()\u001b[22m\n\u001b[2m    12 × locator resolved to <tr data-seq=\"\" data-unit=\"U1\" data-upstream=\"\" data-attempts=\"0\" data-request-id=\"\" data-urgent=\"false\" data-status=\"QUEUED\" data-original-status=\"\" data-testid=\"result-row\" data-item=\"p5_nh0_nm2_nv0.jpg\" data-id=\"7830076a-01da-4c85-814b-d1765fd76502\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"QUEUED\"\u001b[22m\n\u001b[2m    45 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-status=\"WARN\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"WARN\" data-item=\"p5_nh0_nm2_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"7830076a-01da-4c85-814b-d1765fd76502\" data-request-id=\"c51ad93b905047b3e4147f7a8fa46b91\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"WARN\"\u001b[22m\n\u001b[2m    - waiting for \"http://127.0.0.1:3430/results\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:3430/results\"\u001b[22m\n\u001b[2m    65 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-status=\"WARN\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"WARN\" data-item=\"p5_nh0_nm2_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"7830076a-01da-4c85-814b-d1765fd76502\" data-request-id=\"c51ad93b905047b3e4147f7a8fa46b91\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"WARN\"\u001b[22m\n\n\n  227 |     await upload(page, [imageFile(filename)]);\n  228 |     const item = page.locator(`[data-testid=\"result-row\"][data-item=\"${filename}\"]`).first();\n> 229 |     await expect(item).toHaveAttribute('data-status', status, { timeout: 60_000 });\n      |                        ^\n  230 |     await expect(item).toHaveAttribute('data-unit', 'U1');\n  231 |     await expect(item).toHaveAttribute('data-urgent', 'false');\n  232 |   });\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:229:24"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:49:00.475Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R2-3-p5-nh0-nm2-nv0-jpg-ALERT/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R2-3-p5-nh0-nm2-nv0-jpg-ALERT/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                    "column": 24,
+                    "line": 229
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-7c3bc63c7e49555b642e",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-4 p5_nh0_nm3_nv0.jpg => ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9056,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:50:11.953Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R2-4-p5-nh0-nm3-nv0-jpg-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-641e16479ba54f4a7934",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-1 p4_nh0_nm0_nv1.jpg => WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8552,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:50:21.167Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R3-1-p4-nh0-nm0-nv1-jpg-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-8e89c41e63e3f81404b1",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-2 p4_nh0_nm0_nv2.jpg => WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7602,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:50:29.729Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R3-2-p4-nh0-nm0-nv2-jpg-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-804552a8f4da6f7cae31",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-3 p4_nh0_nm0_nv3.jpg => ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7493,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:50:37.338Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R3-3-p4-nh0-nm0-nv3-jpg-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-5705729e179f5d69301d",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-4 p4_nh0_nm0_nv0.jpg => OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7675,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:50:44.835Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R3-4-p4-nh0-nm0-nv0-jpg-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-e2f9bc6aba75b560e3b2",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-1 p0_nh0_nm0_nv0.jpg => INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7545,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:50:52.517Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R4-1-p0-nh0-nm0-nv0-jpg-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-187f0e5155c5660a2d4d",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-2 p1_nh0_nm0_nv0.jpg => OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7274,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:51:00.069Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R4-2-p1-nh0-nm0-nv0-jpg-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-5386530f75960161f7b9",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-3 p2_nh0_nm0_nv0.jpg => OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8065,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:51:07.349Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R4-3-p2-nh0-nm0-nv0-jpg-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-5a361d9dfa70ded07efa",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-4 p15_nh0_nm0_nv0.jpg => OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7707,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:51:15.417Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R4-4-p15-nh0-nm0-nv0-jpg-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-56eb47986b29407f06e1",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-5 p16_nh0_nm0_nv0.jpg => INVALID",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 72053,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-testid=\"result-row\"][data-item=\"p16_nh0_nm0_nv0.jpg\"]').first()\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-testid=\"result-row\"][data-item=\"p16_nh0_nm0_nv0.jpg\"]').first() with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"result-row\"][data-item=\"p16_nh0_nm0_nv0.jpg\"]').first()\u001b[22m\n\u001b[2m    12 × locator resolved to <tr data-seq=\"\" data-unit=\"U1\" data-upstream=\"\" data-attempts=\"0\" data-request-id=\"\" data-urgent=\"false\" data-status=\"QUEUED\" data-original-status=\"\" data-testid=\"result-row\" data-item=\"p16_nh0_nm0_nv0.jpg\" data-id=\"c1ca275a-16a2-4af5-ac86-644dbcccdb17\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"QUEUED\"\u001b[22m\n\u001b[2m    45 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-status=\"OK\" data-attempts=\"1\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"OK\" data-item=\"p16_nh0_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"c1ca275a-16a2-4af5-ac86-644dbcccdb17\" data-request-id=\"1eb04ef78d242c947b1dcee4b1770de3\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"OK\"\u001b[22m\n\u001b[2m    - waiting for \"http://127.0.0.1:3430/results\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:3430/results\"\u001b[22m\n\u001b[2m    65 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-status=\"OK\" data-attempts=\"1\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"OK\" data-item=\"p16_nh0_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"c1ca275a-16a2-4af5-ac86-644dbcccdb17\" data-request-id=\"1eb04ef78d242c947b1dcee4b1770de3\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"OK\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-testid=\"result-row\"][data-item=\"p16_nh0_nm0_nv0.jpg\"]').first()\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-testid=\"result-row\"][data-item=\"p16_nh0_nm0_nv0.jpg\"]').first() with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"result-row\"][data-item=\"p16_nh0_nm0_nv0.jpg\"]').first()\u001b[22m\n\u001b[2m    12 × locator resolved to <tr data-seq=\"\" data-unit=\"U1\" data-upstream=\"\" data-attempts=\"0\" data-request-id=\"\" data-urgent=\"false\" data-status=\"QUEUED\" data-original-status=\"\" data-testid=\"result-row\" data-item=\"p16_nh0_nm0_nv0.jpg\" data-id=\"c1ca275a-16a2-4af5-ac86-644dbcccdb17\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"QUEUED\"\u001b[22m\n\u001b[2m    45 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-status=\"OK\" data-attempts=\"1\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"OK\" data-item=\"p16_nh0_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"c1ca275a-16a2-4af5-ac86-644dbcccdb17\" data-request-id=\"1eb04ef78d242c947b1dcee4b1770de3\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"OK\"\u001b[22m\n\u001b[2m    - waiting for \"http://127.0.0.1:3430/results\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:3430/results\"\u001b[22m\n\u001b[2m    65 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-status=\"OK\" data-attempts=\"1\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"OK\" data-item=\"p16_nh0_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"c1ca275a-16a2-4af5-ac86-644dbcccdb17\" data-request-id=\"1eb04ef78d242c947b1dcee4b1770de3\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"OK\"\u001b[22m\n\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:229:24",
+                    "location": {
+                      "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                      "column": 24,
+                      "line": 229
+                    },
+                    "snippet": "  227 |     await upload(page, [imageFile(filename)]);\n  228 |     const item = page.locator(`[data-testid=\"result-row\"][data-item=\"${filename}\"]`).first();\n> 229 |     await expect(item).toHaveAttribute('data-status', status, { timeout: 60_000 });\n      |                        ^\n  230 |     await expect(item).toHaveAttribute('data-unit', 'U1');\n  231 |     await expect(item).toHaveAttribute('data-urgent', 'false');\n  232 |   });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                        "column": 24,
+                        "line": 229
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-testid=\"result-row\"][data-item=\"p16_nh0_nm0_nv0.jpg\"]').first()\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-testid=\"result-row\"][data-item=\"p16_nh0_nm0_nv0.jpg\"]').first() with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"result-row\"][data-item=\"p16_nh0_nm0_nv0.jpg\"]').first()\u001b[22m\n\u001b[2m    12 × locator resolved to <tr data-seq=\"\" data-unit=\"U1\" data-upstream=\"\" data-attempts=\"0\" data-request-id=\"\" data-urgent=\"false\" data-status=\"QUEUED\" data-original-status=\"\" data-testid=\"result-row\" data-item=\"p16_nh0_nm0_nv0.jpg\" data-id=\"c1ca275a-16a2-4af5-ac86-644dbcccdb17\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"QUEUED\"\u001b[22m\n\u001b[2m    45 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-status=\"OK\" data-attempts=\"1\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"OK\" data-item=\"p16_nh0_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"c1ca275a-16a2-4af5-ac86-644dbcccdb17\" data-request-id=\"1eb04ef78d242c947b1dcee4b1770de3\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"OK\"\u001b[22m\n\u001b[2m    - waiting for \"http://127.0.0.1:3430/results\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:3430/results\"\u001b[22m\n\u001b[2m    65 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-status=\"OK\" data-attempts=\"1\" data-urgent=\"false\" data-testid=\"result-row\" data-original-status=\"OK\" data-item=\"p16_nh0_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"c1ca275a-16a2-4af5-ac86-644dbcccdb17\" data-request-id=\"1eb04ef78d242c947b1dcee4b1770de3\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"OK\"\u001b[22m\n\n\n  227 |     await upload(page, [imageFile(filename)]);\n  228 |     const item = page.locator(`[data-testid=\"result-row\"][data-item=\"${filename}\"]`).first();\n> 229 |     await expect(item).toHaveAttribute('data-status', status, { timeout: 60_000 });\n      |                        ^\n  230 |     await expect(item).toHaveAttribute('data-unit', 'U1');\n  231 |     await expect(item).toHaveAttribute('data-urgent', 'false');\n  232 |   });\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:229:24"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:51:23.131Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R4-5-p16-nh0-nm0-nv0-jpg-INVALID/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R4-5-p16-nh0-nm0-nv0-jpg-INVALID/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                    "column": 24,
+                    "line": 229
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-09a4c4557488e3c2280f",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-6 p17_nh0_nm0_nv0.jpg => INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8021,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:52:36.156Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-R4-6-p17-nh0-nm0-nv0-jpg-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-314d776feab569e0e663",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-1 p16_nh1_nm0_nv0.jpg => INVALID",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 71861,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-testid=\"result-row\"][data-item=\"p16_nh1_nm0_nv0.jpg\"]').first()\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-testid=\"result-row\"][data-item=\"p16_nh1_nm0_nv0.jpg\"]').first() with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"result-row\"][data-item=\"p16_nh1_nm0_nv0.jpg\"]').first()\u001b[22m\n\u001b[2m    12 × locator resolved to <tr data-seq=\"\" data-unit=\"U1\" data-upstream=\"\" data-attempts=\"0\" data-request-id=\"\" data-urgent=\"false\" data-status=\"QUEUED\" data-original-status=\"\" data-testid=\"result-row\" data-item=\"p16_nh1_nm0_nv0.jpg\" data-id=\"6e4d229d-fd97-43a7-b5bf-45dfccc64688\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"QUEUED\"\u001b[22m\n\u001b[2m    21 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-urgent=\"false\" data-status=\"ALERT\" data-testid=\"result-row\" data-original-status=\"ALERT\" data-item=\"p16_nh1_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"6e4d229d-fd97-43a7-b5bf-45dfccc64688\" data-request-id=\"560859920418f92dea193e6aa11db2b5\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"ALERT\"\u001b[22m\n\u001b[2m    - waiting for \"http://127.0.0.1:3430/results\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:3430/results\"\u001b[22m\n\u001b[2m    89 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-urgent=\"false\" data-status=\"ALERT\" data-testid=\"result-row\" data-original-status=\"ALERT\" data-item=\"p16_nh1_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"6e4d229d-fd97-43a7-b5bf-45dfccc64688\" data-request-id=\"560859920418f92dea193e6aa11db2b5\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"ALERT\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-testid=\"result-row\"][data-item=\"p16_nh1_nm0_nv0.jpg\"]').first()\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-testid=\"result-row\"][data-item=\"p16_nh1_nm0_nv0.jpg\"]').first() with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"result-row\"][data-item=\"p16_nh1_nm0_nv0.jpg\"]').first()\u001b[22m\n\u001b[2m    12 × locator resolved to <tr data-seq=\"\" data-unit=\"U1\" data-upstream=\"\" data-attempts=\"0\" data-request-id=\"\" data-urgent=\"false\" data-status=\"QUEUED\" data-original-status=\"\" data-testid=\"result-row\" data-item=\"p16_nh1_nm0_nv0.jpg\" data-id=\"6e4d229d-fd97-43a7-b5bf-45dfccc64688\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"QUEUED\"\u001b[22m\n\u001b[2m    21 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-urgent=\"false\" data-status=\"ALERT\" data-testid=\"result-row\" data-original-status=\"ALERT\" data-item=\"p16_nh1_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"6e4d229d-fd97-43a7-b5bf-45dfccc64688\" data-request-id=\"560859920418f92dea193e6aa11db2b5\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"ALERT\"\u001b[22m\n\u001b[2m    - waiting for \"http://127.0.0.1:3430/results\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:3430/results\"\u001b[22m\n\u001b[2m    89 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-urgent=\"false\" data-status=\"ALERT\" data-testid=\"result-row\" data-original-status=\"ALERT\" data-item=\"p16_nh1_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"6e4d229d-fd97-43a7-b5bf-45dfccc64688\" data-request-id=\"560859920418f92dea193e6aa11db2b5\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"ALERT\"\u001b[22m\n\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:229:24",
+                    "location": {
+                      "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                      "column": 24,
+                      "line": 229
+                    },
+                    "snippet": "  227 |     await upload(page, [imageFile(filename)]);\n  228 |     const item = page.locator(`[data-testid=\"result-row\"][data-item=\"${filename}\"]`).first();\n> 229 |     await expect(item).toHaveAttribute('data-status', status, { timeout: 60_000 });\n      |                        ^\n  230 |     await expect(item).toHaveAttribute('data-unit', 'U1');\n  231 |     await expect(item).toHaveAttribute('data-urgent', 'false');\n  232 |   });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                        "column": 24,
+                        "line": 229
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-testid=\"result-row\"][data-item=\"p16_nh1_nm0_nv0.jpg\"]').first()\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-testid=\"result-row\"][data-item=\"p16_nh1_nm0_nv0.jpg\"]').first() with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"result-row\"][data-item=\"p16_nh1_nm0_nv0.jpg\"]').first()\u001b[22m\n\u001b[2m    12 × locator resolved to <tr data-seq=\"\" data-unit=\"U1\" data-upstream=\"\" data-attempts=\"0\" data-request-id=\"\" data-urgent=\"false\" data-status=\"QUEUED\" data-original-status=\"\" data-testid=\"result-row\" data-item=\"p16_nh1_nm0_nv0.jpg\" data-id=\"6e4d229d-fd97-43a7-b5bf-45dfccc64688\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"QUEUED\"\u001b[22m\n\u001b[2m    21 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-urgent=\"false\" data-status=\"ALERT\" data-testid=\"result-row\" data-original-status=\"ALERT\" data-item=\"p16_nh1_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"6e4d229d-fd97-43a7-b5bf-45dfccc64688\" data-request-id=\"560859920418f92dea193e6aa11db2b5\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"ALERT\"\u001b[22m\n\u001b[2m    - waiting for \"http://127.0.0.1:3430/results\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:3430/results\"\u001b[22m\n\u001b[2m    89 × locator resolved to <tr data-seq=\"1\" data-unit=\"U1\" data-attempts=\"1\" data-urgent=\"false\" data-status=\"ALERT\" data-testid=\"result-row\" data-original-status=\"ALERT\" data-item=\"p16_nh1_nm0_nv0.jpg\" data-upstream=\"172.20.0.2:8201\" data-id=\"6e4d229d-fd97-43a7-b5bf-45dfccc64688\" data-request-id=\"560859920418f92dea193e6aa11db2b5\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"ALERT\"\u001b[22m\n\n\n  227 |     await upload(page, [imageFile(filename)]);\n  228 |     const item = page.locator(`[data-testid=\"result-row\"][data-item=\"${filename}\"]`).first();\n> 229 |     await expect(item).toHaveAttribute('data-status', status, { timeout: 60_000 });\n      |                        ^\n  230 |     await expect(item).toHaveAttribute('data-unit', 'U1');\n  231 |     await expect(item).toHaveAttribute('data-urgent', 'false');\n  232 |   });\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:229:24"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:52:44.428Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-PRI-1-p16-nh1-nm0-nv0-jpg-INVALID/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-PRI-1-p16-nh1-nm0-nv0-jpg-INVALID/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                    "column": 24,
+                    "line": 229
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-0097518d3b674547fcee",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-MOCK-1 gate.jpg => OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7890,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:53:57.126Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-MOCK-1-gate-jpg-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-5b83c9a3811f55654a50",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-MOCK-2 p6_nh0_nm1_nv3_a.jpg => WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7629,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:05.184Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-MOCK-2-p6-nh0-nm1-nv3-a-jpg-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-761904c3fc14a892f258",
+          "file": "test/e2e/tc.spec.js",
+          "line": 225,
+          "column": 3
+        },
+        {
+          "title": "TC-G1-1 empty normal batch is rejected atomically",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1587,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:12.823Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G1-1-empty--3c981-atch-is-rejected-atomically/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-cb1009696e1d28d07346",
+          "file": "test/e2e/tc.spec.js",
+          "line": 235,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-2 normal batch of one is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1988,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:14.417Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G1-2-normal-batch-of-one-is-accepted/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-91254bf89a10bb4354ac",
+          "file": "test/e2e/tc.spec.js",
+          "line": 242,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-3 normal batch of 29 is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8664,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:16.409Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G1-3-normal-batch-of-29-is-accepted/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-5137abf1a8da1c4a1774",
+          "file": "test/e2e/tc.spec.js",
+          "line": 249,
+          "column": 3
+        },
+        {
+          "title": "TC-G1-4 normal batch of 30 is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8596,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:25.079Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G1-4-normal-batch-of-30-is-accepted/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-3f64d46d0ec3d831cbfe",
+          "file": "test/e2e/tc.spec.js",
+          "line": 249,
+          "column": 3
+        },
+        {
+          "title": "TC-G1-5 normal batch of 31 is rejected atomically",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1656,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:33.682Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G1-5-normal-a581b-f-31-is-rejected-atomically/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-6506d65b36562d08c619",
+          "file": "test/e2e/tc.spec.js",
+          "line": 258,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-6 normal batch of two is accepted with final OK rows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8453,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:35.345Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G1-6-normal-74ace-accepted-with-final-OK-rows/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-aa31a689042f5cf81367",
+          "file": "test/e2e/tc.spec.js",
+          "line": 266,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-1 JPEG one byte below 5 MiB is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3334,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:43.809Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G2-1-JPEG-one-byte-below-5-MiB-is-accepted/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-499e6ff0097b1169d32f",
+          "file": "test/e2e/tc.spec.js",
+          "line": 278,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-2 JPEG exactly 5 MiB is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3215,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:47.147Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G2-2-JPEG-exactly-5-MiB-is-accepted/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-bf0cb92c34237ee9e139",
+          "file": "test/e2e/tc.spec.js",
+          "line": 284,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-3 JPEG one byte over 5 MiB rejects the whole batch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2982,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:50.370Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G2-3-JPEG-o-09c50-MiB-rejects-the-whole-batch/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-a5d7a372a521d5b18e7d",
+          "file": "test/e2e/tc.spec.js",
+          "line": 290,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-4 a PNG image is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1936,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:53.358Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G2-4-a-PNG-image-is-accepted/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-d914b5dbc95911a29e1c",
+          "file": "test/e2e/tc.spec.js",
+          "line": 297,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-5 a non-image file rejects the whole batch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1630,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:55.299Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G2-5-a-non-image-file-rejects-the-whole-batch/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-1ab2f233804329c70876",
+          "file": "test/e2e/tc.spec.js",
+          "line": 303,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-1 urgent batch of 4 is accepted and marked urgent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2190,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:56.935Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G3-1-urgent-b9df1--accepted-and-marked-urgent/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-6e8b5b7f179d30e61d09",
+          "file": "test/e2e/tc.spec.js",
+          "line": 311,
+          "column": 3
+        },
+        {
+          "title": "TC-G3-2 urgent batch of 5 is accepted and marked urgent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2162,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:54:59.132Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G3-2-urgent-22d2c--accepted-and-marked-urgent/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-9f5dd23aed346d8d9e34",
+          "file": "test/e2e/tc.spec.js",
+          "line": 311,
+          "column": 3
+        },
+        {
+          "title": "TC-G3-3 urgent batch of six is rejected atomically",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7733,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('submit-error')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('submit-error') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('submit-error')\u001b[22m\n\u001b[2m    14 × locator resolved to <p role=\"alert\" class=\"error\" data-testid=\"submit-error\"></p>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('submit-error')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('submit-error') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('submit-error')\u001b[22m\n\u001b[2m    14 × locator resolved to <p role=\"alert\" class=\"error\" data-testid=\"submit-error\"></p>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at upload (/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:65:52)\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:324:20",
+                    "location": {
+                      "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                      "column": 52,
+                      "line": 65
+                    },
+                    "snippet": "  63 |   const response = await responsePromise;\n  64 |   if (!expectAccepted) {\n> 65 |     await expect(page.getByTestId('submit-error')).toBeVisible();\n     |                                                    ^\n  66 |     return response;\n  67 |   }\n  68 |   expect(response.status()).toBe(201);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                        "column": 52,
+                        "line": 65
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('submit-error')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('submit-error') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('submit-error')\u001b[22m\n\u001b[2m    14 × locator resolved to <p role=\"alert\" class=\"error\" data-testid=\"submit-error\"></p>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n  63 |   const response = await responsePromise;\n  64 |   if (!expectAccepted) {\n> 65 |     await expect(page.getByTestId('submit-error')).toBeVisible();\n     |                                                    ^\n  66 |     return response;\n  67 |   }\n  68 |   expect(response.status()).toBe(201);\n    at upload (/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:65:52)\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:324:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:55:01.300Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G3-3-urgent-83f06--six-is-rejected-atomically/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G3-3-urgent-83f06--six-is-rejected-atomically/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                    "column": 52,
+                    "line": 65
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-7bbf305c508df855d649",
+          "file": "test/e2e/tc.spec.js",
+          "line": 321,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-1 dispatcher enforces urgent four to one with normal work waiting",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11484,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:55:09.829Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G4-1-dispat-fc7bc-ne-with-normal-work-waiting/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-f9d50e99b493e275263f",
+          "file": "test/e2e/tc.spec.js",
+          "line": 329,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-2 urgent work may run six consecutively when no normal item waits",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9081,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:55:21.449Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G4-2-urgent-bd36f-y-when-no-normal-item-waits/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-8dc90e19776431ee2ee8",
+          "file": "test/e2e/tc.spec.js",
+          "line": 354,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-1 mock retries fail2 twice and poison exactly three times",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8463,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:55:30.540Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G5-1-mock-r-26413--poison-exactly-three-times/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-545d3e791c979e15b914",
+          "file": "test/e2e/tc.spec.js",
+          "line": 370,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-2 resubmitting poison creates a fresh three-attempt ERROR row",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14641,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:55:39.011Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G5-2-resubm-1c81d-esh-three-attempt-ERROR-row/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-eebfcb97e26ba01dea3f",
+          "file": "test/e2e/tc.spec.js",
+          "line": 384,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-1 normal queue accepts P plus n equal to 199",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6185,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:55:53.659Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G6-1-normal-eaada-cepts-P-plus-n-equal-to-199/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-2d84dd2f10d2149635dd",
+          "file": "test/e2e/tc.spec.js",
+          "line": 404,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-2 normal queue accepts P plus n equal to 200",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7074,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:55:59.851Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G6-2-normal-8f1ac-cepts-P-plus-n-equal-to-200/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-5093f020396275c2e817",
+          "file": "test/e2e/tc.spec.js",
+          "line": 412,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-3 item 201 returns HTTP 429 and Retry-After 60",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7069,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:56:06.931Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G6-3-item-2-6943d-HTTP-429-and-Retry-After-60/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-f8b409475208bdbe80ed",
+          "file": "test/e2e/tc.spec.js",
+          "line": 420,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-4 Retry-After is 60, 120 and 180 at P plus n 208, 209 and 217",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7574,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:56:14.007Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G6-4-Retry--a5536-at-P-plus-n-208-209-and-217/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c70799c3d0917b7dfca3",
+          "file": "test/e2e/tc.spec.js",
+          "line": 432,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-5 urgent five is accepted while normal pending remains 200",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6939,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:56:21.585Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G6-5-urgent-599ec--normal-pending-remains-200/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-12018a099b0cb22e57ac",
+          "file": "test/e2e/tc.spec.js",
+          "line": 452,
+          "column": 1
+        },
+        {
+          "title": "TC-G7-1 G7 precedence gives ALERT for p5_nh0_nm1_nv3.jpg",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7459,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:56:28.531Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G7-1-G7-pre-1d2ea-LERT-for-p5-nh0-nm1-nv3-jpg/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-8d8ec8899b82e285253c",
+          "file": "test/e2e/tc.spec.js",
+          "line": 474,
+          "column": 3
+        },
+        {
+          "title": "TC-G7-2 G7 precedence gives WARN for p5_nh0_nm1_nv1.jpg",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7389,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:56:35.996Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G7-2-G7-pre-bb2bf-WARN-for-p5-nh0-nm1-nv1-jpg/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c78ec200e9ee200ccb5e",
+          "file": "test/e2e/tc.spec.js",
+          "line": 474,
+          "column": 3
+        },
+        {
+          "title": "TC-G7-3 G7 precedence gives INVALID for p0_nh0_nm0_nv1.jpg",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7612,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:56:43.391Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G7-3-G7-pre-c932d-ALID-for-p0-nh0-nm0-nv1-jpg/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-b4a33f99914f63d0d161",
+          "file": "test/e2e/tc.spec.js",
+          "line": 474,
+          "column": 3
+        },
+        {
+          "title": "TC-G8-1 reviewer override rejects a nine code point reason",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9658,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:56:51.009Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G8-1-review-0cefa-ts-a-nine-code-point-reason/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-858db49798bd2d0a148b",
+          "file": "test/e2e/tc.spec.js",
+          "line": 491,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-2 reviewer override accepts a trimmed ten code point reason",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8419,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:00.677Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G8-2-review-7958e-immed-ten-code-point-reason/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c16b04bea6d0716f4273",
+          "file": "test/e2e/tc.spec.js",
+          "line": 502,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-3 reviewer override accepts an eleven code point reason",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8378,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:09.101Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G8-3-review-6caac-an-eleven-code-point-reason/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-55cb2b69c54d6318f566",
+          "file": "test/e2e/tc.spec.js",
+          "line": 512,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-4 staff and admin cannot override through UI or a replayed server action",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9748,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:17.483Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G8-4-staff--b5e55-or-a-replayed-server-action/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-8cc474b3b91db5bc3392",
+          "file": "test/e2e/tc.spec.js",
+          "line": 523,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-1 report excludes INVALID and ERROR from OK rate and exports CSV",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5179,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:27.237Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G9-1-report-4e56c-rom-OK-rate-and-exports-CSV/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-2d9794e114234c5038b5",
+          "file": "test/e2e/tc.spec.js",
+          "line": 560,
+          "column": 1
+        },
+        {
+          "title": "TC-G10-1 report ok rate 89.9 gives alert red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7778,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:32.423Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G10-1-report-ok-rate-89-9-gives-alert-red/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-cc6f3a2092fa574132e2",
+          "file": "test/e2e/tc.spec.js",
+          "line": 588,
+          "column": 3
+        },
+        {
+          "title": "TC-G10-2 report ok rate 90.0 gives alert none",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4886,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:40.206Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G10-2-report-ok-rate-90-0-gives-alert-none/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-6d1f3c2b9f3b34e5ebf9",
+          "file": "test/e2e/tc.spec.js",
+          "line": 588,
+          "column": 3
+        },
+        {
+          "title": "TC-G10-3 report ok rate 90.1 gives alert none",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8532,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:45.097Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G10-3-report-ok-rate-90-1-gives-alert-none/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-715957f39d8992ca35d2",
+          "file": "test/e2e/tc.spec.js",
+          "line": 588,
+          "column": 3
+        },
+        {
+          "title": "TC-G11-1 CSV header and U1 report row match the displayed report",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2704,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:53.635Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G11-1-CSV-h-a963e--match-the-displayed-report/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-3e2b20760ad4b6e4b23b",
+          "file": "test/e2e/tc.spec.js",
+          "line": 601,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-1 staff2 cannot see staff1 U1 results",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2746,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:56.346Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G12-1-staff2-cannot-see-staff1-U1-results/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-cf3af32a9fe6bbe99713",
+          "file": "test/e2e/tc.spec.js",
+          "line": 621,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-2 staff1 is denied telemetry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1573,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:57:59.098Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G12-2-staff1-is-denied-telemetry/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-01a115f9b105c75011b4",
+          "file": "test/e2e/tc.spec.js",
+          "line": 629,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-3 admin1 cannot submit or override results",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9614,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:58:00.677Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G12-3-admin-0e857--submit-or-override-results/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-f84306adf4932702613b",
+          "file": "test/e2e/tc.spec.js",
+          "line": 637,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-4 reviewer1 sees U1 and U2 results and reports",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3803,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:58:10.296Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G12-4-revie-7b189--and-U2-results-and-reports/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-2674765e4a09f7475e45",
+          "file": "test/e2e/tc.spec.js",
+          "line": 659,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-2 report rate uses overridden status",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9832,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:58:14.106Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G9-2-report-rate-uses-overridden-status/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-f4e2110efde0e02407f9",
+          "file": "test/e2e/tc.spec.js",
+          "line": 674,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-3 report shows NA and no alert when denominator is zero",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8942,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:58:23.942Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G9-3-report-43a86-rt-when-denominator-is-zero/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-0e7a36817a523f287e39",
+          "file": "test/e2e/tc.spec.js",
+          "line": 702,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-4 report rate rounds half up at 89.94, 89.95 and 89.96",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1247,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:58:32.890Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G9-4-report-932b8-up-at-89-94-89-95-and-89-96/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-622442dadb349c46cb1e",
+          "file": "test/e2e/tc.spec.js",
+          "line": 716,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-5 report counts the upload under the Asia/Bangkok submit date",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2529,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:58:34.145Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-G9-5-report-3dd66-he-Asia-Bangkok-submit-date/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-93d810fcebd91b8b50f4",
+          "file": "test/e2e/tc.spec.js",
+          "line": 732,
+          "column": 1
+        },
+        {
+          "title": "TC-AUTH-1 all four roles sign in and a wrong password does not create a session",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3122,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:58:36.681Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-AUTH-1-all--01c1a-d-does-not-create-a-session/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-53d87179139222852804",
+          "file": "test/e2e/tc.spec.js",
+          "line": 750,
+          "column": 1
+        },
+        {
+          "title": "TC-RES-1 results show 300 final rows in descending order with row evidence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 80478,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T00:58:39.808Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-RES-1-resul-83ad9-ing-order-with-row-evidence/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-e374652f06c33614b7df",
+          "file": "test/e2e/tc.spec.js",
+          "line": 769,
+          "column": 1
+        },
+        {
+          "title": "TC-SYS-1 health and build stamp match the mock deployment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1850,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T01:00:00.285Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-SYS-1-healt-d8e48-p-match-the-mock-deployment/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c6648cf25ba0c80a9853",
+          "file": "test/e2e/tc.spec.js",
+          "line": 801,
+          "column": 1
+        },
+        {
+          "title": "TC-SYS-2 test control API requires the correct key",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 994,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T01:00:02.142Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-SYS-2-test--5dd2d-PI-requires-the-correct-key/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-e8f8c74c3cb0526ad9ba",
+          "file": "test/e2e/tc.spec.js",
+          "line": 816,
+          "column": 1
+        },
+        {
+          "title": "TC-SYS-3 upstream rejects an invalid bearer and dispatcher requests succeed without logging credentials",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8347,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T01:00:03.143Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-SYS-3-upstr-71088-without-logging-credentials/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-dffafad6177bc5a53816",
+          "file": "test/e2e/tc.spec.js",
+          "line": 834,
+          "column": 1
+        },
+        {
+          "title": "TC-SYS-4 a normal batch reaches both upstreams and telemetry exposes both rows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10250,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T01:00:11.496Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-SYS-4-a-nor-c6155-telemetry-exposes-both-rows/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-21e086e9190b654fa970",
+          "file": "test/e2e/tc.spec.js",
+          "line": 850,
+          "column": 1
+        },
+        {
+          "title": "TC-SYS-5 GPU failover run has zero errors from second 40 to 90 with GPU 1 restarted after 90 s",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 882,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m90\u001b[39m\nReceived:    \u001b[31m43.754\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m90\u001b[39m\nReceived:    \u001b[31m43.754\u001b[39m\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:883:20",
+                    "location": {
+                      "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                      "column": 20,
+                      "line": 883
+                    },
+                    "snippet": "  881 |   expect(stopS).toBeGreaterThanOrEqual(29);\n  882 |   expect(stopS).toBeLessThanOrEqual(31);\n> 883 |   expect(restartS).toBeGreaterThanOrEqual(90);\n      |                    ^\n  884 |   expect(fo.errors_40_90).toBe(0);\n  885 | });\n  886 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                        "column": 20,
+                        "line": 883
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m90\u001b[39m\nReceived:    \u001b[31m43.754\u001b[39m\n\n  881 |   expect(stopS).toBeGreaterThanOrEqual(29);\n  882 |   expect(stopS).toBeLessThanOrEqual(31);\n> 883 |   expect(restartS).toBeGreaterThanOrEqual(90);\n      |                    ^\n  884 |   expect(fo.errors_40_90).toBe(0);\n  885 | });\n  886 |\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:883:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T01:00:21.750Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-SYS-5-GPU-f-221ab--GPU-1-restarted-after-90-s/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-SYS-5-GPU-f-221ab--GPU-1-restarted-after-90-s/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                    "column": 20,
+                    "line": 883
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-222d269e55a6da11022b",
+          "file": "test/e2e/tc.spec.js",
+          "line": 869,
+          "column": 1
+        },
+        {
+          "title": "TC-MODEL-1 training artifacts meet the dataset, epoch, time and F1 requirements",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1038,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T01:00:23.449Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-MODEL-1-tra-5437c-ch-time-and-F1-requirements/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-b6e424792fd9c669c73c",
+          "file": "test/e2e/tc.spec.js",
+          "line": 887,
+          "column": 1
+        },
+        {
+          "title": "TC-SLO-1 serving reports meet p95 and error-rate limits at c1, c2 and c3",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 793,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T01:00:24.631Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-SLO-1-servi-588cb-rate-limits-at-c1-c2-and-c3/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-61197798ecfd49df29ee",
+          "file": "test/e2e/tc.spec.js",
+          "line": 909,
+          "column": 1
+        },
+        {
+          "title": "TC-SEC-1 repository scan and test API deny requests without a key",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 902,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T01:00:25.434Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-SEC-1-repos-e7afd-deny-requests-without-a-key/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-9d0931fc7d8df1b6a855",
+          "file": "test/e2e/tc.spec.js",
+          "line": 927,
+          "column": 1
+        },
+        {
+          "title": "TC-BUG-1 BUG_MODE 0 and 1 boundary-run evidence is recorded",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 815,
+                  "error": {
+                    "message": "Error: TC-BUG-1 requires separate BUG_MODE=0 and BUG_MODE=1 suite results; no BUG-HUNT.md exists and changing the running container mode is outside this run.",
+                    "stack": "Error: TC-BUG-1 requires separate BUG_MODE=0 and BUG_MODE=1 suite results; no BUG-HUNT.md exists and changing the running container mode is outside this run.\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:962:38",
+                    "location": {
+                      "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                      "column": 38,
+                      "line": 962
+                    },
+                    "snippet": "  960 |     ['BUG_MODE=1 suite result', 'missing'], ['BUG-HUNT.md', fs.existsSync(bughunt) ? bughunt : 'missing'],\n  961 |   ]);\n> 962 |   if (!fs.existsSync(bughunt)) throw new Error('TC-BUG-1 requires separate BUG_MODE=0 and BUG_MODE=1 suite results; no BUG-HUNT.md exists and changing the running container mode is outside this run.');\n      |                                      ^\n  963 |   const report = fs.readFileSync(bughunt, 'utf8');\n  964 |   expect(report).toMatch(/BUG_MODE=0/);\n  965 |   expect(report).toMatch(/BUG_MODE=1/);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                        "column": 38,
+                        "line": 962
+                      },
+                      "message": "Error: TC-BUG-1 requires separate BUG_MODE=0 and BUG_MODE=1 suite results; no BUG-HUNT.md exists and changing the running container mode is outside this run.\n\n  960 |     ['BUG_MODE=1 suite result', 'missing'], ['BUG-HUNT.md', fs.existsSync(bughunt) ? bughunt : 'missing'],\n  961 |   ]);\n> 962 |   if (!fs.existsSync(bughunt)) throw new Error('TC-BUG-1 requires separate BUG_MODE=0 and BUG_MODE=1 suite results; no BUG-HUNT.md exists and changing the running container mode is outside this run.');\n      |                                      ^\n  963 |   const report = fs.readFileSync(bughunt, 'utf8');\n  964 |   expect(report).toMatch(/BUG_MODE=0/);\n  965 |   expect(report).toMatch(/BUG_MODE=1/);\n    at /workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js:962:38"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T01:00:26.343Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-BUG-1-BUG-M-770a0-ry-run-evidence-is-recorded/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/pwA-bug-out/test-e2e-tc-TC-BUG-1-BUG-M-770a0-ry-run-evidence-is-recorded/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/hw9a-sitegate/app/test/e2e/tc.spec.js",
+                    "column": 38,
+                    "line": 962
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-ef3c5c0fd6999330c51f",
+          "file": "test/e2e/tc.spec.js",
+          "line": 955,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-22T00:48:16.769Z",
+    "duration": 730539.236,
+    "expected": 68,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  }
+}
